@@ -1,0 +1,39 @@
+/* ====== TEACHER PANEL: the HOD's department pages ====== */
+.hod-tabs { margin-bottom: 14px; flex-wrap: wrap; }
+.icon-btn[disabled] { opacity: .35; cursor: not-allowed; filter: grayscale(.6); }          /* e.g. the ✓ of a leave that still needs its document */
+.hod-ml { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+.hod-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin: 14px 0; }
+.hod-charts .barchart.gb { width: 100%; height: auto; max-height: 240px; }
+.gb-bar:hover path { opacity: .8; }
+.hod-table { margin-top: 8px; font-size: .85rem; } .hod-table summary { cursor: pointer; color: var(--text-muted); } .hod-table table { margin-top: 6px; }
+.hod-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 12px; }
+.hod-filters select, .hod-filters input:not([type=checkbox]) { width: auto; padding: 7px 10px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-card); color: var(--text-primary); max-width: 100%; }
+.hod-classes { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-bottom: 12px; }
+.hod-class { display: flex; flex-direction: column; gap: 2px; text-align: left; padding: 12px; cursor: pointer; border: 1px solid var(--border-light); font: inherit; color: inherit; }
+.hod-class.on { border-color: var(--primary); box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 25%, transparent); }
+.hod-pick { max-height: 46vh; overflow: auto; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 4px 8px; }
+.hod-pick-row { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border-light); cursor: pointer; }
+.hod-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0 10px; }
+
+/* department change (HOD page, owner page, student profile card) */
+.hod-head-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+.hod-head-row .hod-tabs { margin-bottom: 0; }
+.dc-list { display: grid; gap: 12px; }
+.dc-req { padding: 14px; } .dc-card .dc-req { padding: 0 0 10px; }
+.dc-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+.dc-steps { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 4px; font-size: .9rem; }
+.dc-steps li { padding-left: 22px; position: relative; overflow-wrap: anywhere; }
+.dc-steps li::before { position: absolute; left: 0; top: 0; }
+.dc-steps li.ok::before { content: '✓'; color: var(--success); font-weight: 700; }
+.dc-steps li.no::before { content: '✕'; color: var(--danger); font-weight: 700; }
+.dc-steps li.wait::before { content: '…'; color: var(--text-muted); font-weight: 700; }
+.dc-acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; } .dc-acts:empty { display: none; }
+.dc-past { margin-top: 10px; } .dc-past summary { cursor: pointer; color: var(--text-muted); margin-bottom: 8px; }
+.dc-card { margin-top: 16px; }
+
+/* who has seen a notice */
+.seen-sum { display: grid; gap: 6px; margin: 4px 0 10px; }
+.seen-bar { height: 8px; border-radius: 4px; background: var(--border-light); overflow: hidden; } .seen-bar i { display: block; height: 100%; background: var(--success); }
+.seen-tabs { margin-bottom: 8px; } .seen-q { width: 100%; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-card); color: var(--text-primary); margin-bottom: 8px; }
+.seen-list { max-height: 48vh; overflow: auto; }
+.hn-to { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }

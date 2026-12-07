@@ -1,0 +1,57 @@
+  <!-- ===== AUTH SCREEN ===== -->
+  <div id="auth-screen" class="screen hidden">
+    <div class="auth-bg"></div>
+    <div class="auth-container">
+      <div class="auth-header">
+        <div class="auth-logo-small">
+          <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="url(#ag)" stroke-width="2"/><path d="M10 26L20 14L30 26" stroke="white" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="11" r="2.5" fill="white"/><defs><linearGradient id="ag" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#3ECFCF"/></linearGradient></defs></svg>
+        </div>
+        <h2>Student Login</h2>
+        <p>Enter your mobile number to get started</p>
+      </div>
+
+      <!-- Step 1: Mobile Number -->
+      <div id="auth-step-1" class="auth-step active">
+        <div class="input-group">
+          <label>Mobile Number</label>
+          <div class="phone-input">
+            <span class="country-code">🇮🇳 +91</span>
+            <input type="tel" id="mobile-input" placeholder="Enter 10-digit mobile number" maxlength="10" />
+          </div>
+        </div>
+        <button class="btn btn-primary full-width" id="send-otp-btn" onclick="sendOTP()">
+          <span>Send OTP</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <p class="auth-note">We'll send a 6-digit OTP to verify your number</p>
+      </div>
+
+      <!-- Step 2: OTP Verification -->
+      <div id="auth-step-2" class="auth-step hidden">
+        <div class="otp-sent-info">
+          <div class="otp-icon">📱</div>
+          <p>OTP sent to <strong id="display-mobile"></strong></p>
+        </div>
+        <div class="input-group">
+          <label>Enter OTP</label>
+          <div class="otp-inputs">
+            <input type="text" class="otp-box" maxlength="1" id="otp1" oninput="otpNext(this,'otp2')" />
+            <input type="text" class="otp-box" maxlength="1" id="otp2" oninput="otpNext(this,'otp3')" />
+            <input type="text" class="otp-box" maxlength="1" id="otp3" oninput="otpNext(this,'otp4')" />
+            <input type="text" class="otp-box" maxlength="1" id="otp4" oninput="otpNext(this,'otp5')" />
+            <input type="text" class="otp-box" maxlength="1" id="otp5" oninput="otpNext(this,'otp6')" />
+            <input type="text" class="otp-box" maxlength="1" id="otp6" oninput="otpNext(this,null)" />
+          </div>
+        </div>
+        <div class="otp-timer">
+          <span id="otp-countdown">Resend OTP in <strong id="timer-count">30s</strong></span>
+          <button id="resend-btn" class="btn-link hidden" onclick="resendOTP()">Resend OTP</button>
+        </div>
+        <button class="btn btn-primary full-width" id="verify-otp-btn" onclick="verifyOTP()">
+          <span>Verify & Continue</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button class="btn-link" onclick="backToMobile()">← Change Number</button>
+      </div>
+    </div>
+  </div>

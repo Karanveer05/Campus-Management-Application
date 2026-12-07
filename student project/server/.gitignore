@@ -1,0 +1,12 @@
+uploads/*
+!uploads/.gitkeep
+*.db
+__pycache__/
+.env
+
+.staff_key
+
+backups/
+demo/
+.jwt_secret
+.livekit_keys

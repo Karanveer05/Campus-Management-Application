@@ -1,0 +1,641 @@
+/* ============================================
+   SMART STUDENT LIFE PLANNER — SPLASH SCREEN
+   Professional Theme
+   ============================================ */
+
+
+/* ============================================
+   1. SPLASH CONTAINER
+   ============================================ */
+
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  background: var(--bg);
+
+  overflow: hidden;
+}
+
+
+.splash-screen.hidden {
+  display: none !important;
+}
+
+
+/* ============================================
+   2. BACKGROUND
+   ============================================ */
+
+.splash-bg {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at 50% 20%,
+      rgba(91, 95, 239, 0.08),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(34, 184, 181, 0.05),
+      transparent 30%
+    );
+
+  pointer-events: none;
+}
+
+
+/* Subtle background glow */
+
+.splash-bg::after {
+  content: "";
+
+  position: absolute;
+
+  width: 380px;
+  height: 380px;
+
+  left: 50%;
+  top: 45%;
+
+  transform: translate(-50%, -50%);
+
+  border-radius: 50%;
+
+  background:
+    rgba(91, 95, 239, 0.05);
+
+  filter: blur(90px);
+}
+
+
+/* ============================================
+   3. PARTICLES
+   ============================================ */
+
+.splash-particles {
+  position: absolute;
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  opacity: 0.35;
+}
+
+
+.particle {
+  position: absolute;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  opacity: 0;
+
+  animation:
+    floatParticle linear infinite;
+}
+
+
+/* Keep animation extremely subtle */
+
+@keyframes floatParticle {
+
+  0% {
+    transform:
+      translateY(100vh);
+
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 0.15;
+  }
+
+  80% {
+    opacity: 0.08;
+  }
+
+  100% {
+    transform:
+      translateY(-20vh);
+
+    opacity: 0;
+  }
+
+}
+
+
+/* ============================================
+   4. SPLASH CONTENT
+   ============================================ */
+
+.splash-content {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+
+  gap: 14px;
+
+  padding: 40px 24px;
+
+  width: 100%;
+
+  max-width: 520px;
+}
+
+
+/* ============================================
+   5. LOGO
+   ============================================ */
+
+.splash-logo {
+  position: relative;
+
+  width: 112px;
+  height: 112px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 8px;
+}
+
+
+/* Logo container */
+
+.logo-icon {
+  width: 78px;
+  height: 78px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  z-index: 3;
+
+  filter:
+    drop-shadow(
+      0 8px 20px rgba(91, 95, 239, 0.18)
+    );
+}
+
+
+.splash-logo svg {
+  width: 78px;
+  height: 78px;
+
+  animation:
+    logoEntrance 0.7s ease forwards;
+}
+
+
+/* ============================================
+   6. LOGO ENTRANCE
+   ============================================ */
+
+@keyframes logoEntrance {
+
+  from {
+    opacity: 0;
+
+    transform:
+      translateY(12px)
+      scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+  }
+
+}
+
+
+/* ============================================
+   7. LOGO RINGS
+   ============================================ */
+
+.logo-ring {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+
+/* Inner ring */
+
+.logo-ring-1 {
+  width: 96px;
+  height: 96px;
+
+  border:
+    1px solid rgba(91, 95, 239, 0.30);
+
+  animation:
+    ringPulse 3s ease-in-out infinite;
+}
+
+
+/* Outer ring */
+
+.logo-ring-2 {
+  width: 112px;
+  height: 112px;
+
+  border:
+    1px solid rgba(34, 184, 181, 0.14);
+
+  animation:
+    ringPulse 3s 0.7s ease-in-out infinite;
+}
+
+
+/* No strong spinning effect */
+
+@keyframes ringPulse {
+
+  0%,
+  100% {
+    transform:
+      scale(1);
+
+    opacity:
+      0.55;
+  }
+
+  50% {
+    transform:
+      scale(1.04);
+
+    opacity:
+      0.95;
+  }
+
+}
+
+
+/* ============================================
+   8. TITLE
+   ============================================ */
+
+.splash-title {
+  font-family:
+    "Outfit",
+    sans-serif;
+
+  font-size:
+    2.35rem;
+
+  font-weight:
+    700;
+
+  line-height:
+    1.12;
+
+  letter-spacing:
+    -0.02em;
+
+  color:
+    #FFFFFF;
+
+  margin-top:
+    4px;
+
+  animation:
+    splashSlideUp 0.65s 0.15s ease both;
+}
+
+
+/* Brand highlight */
+
+.splash-title span {
+  color:
+    #818CF8;
+
+  background:
+    none;
+
+  -webkit-text-fill-color:
+    initial;
+}
+
+
+/* ============================================
+   9. TAGLINE
+   ============================================ */
+
+.splash-tagline {
+  color:
+    #AEB6C5;
+
+  font-size:
+    0.98rem;
+
+  font-weight:
+    400;
+
+  line-height:
+    1.6;
+
+  max-width:
+    380px;
+
+  animation:
+    splashSlideUp 0.65s 0.28s ease both;
+}
+
+
+/* ============================================
+   10. LOADER
+   ============================================ */
+
+.splash-loader {
+  width:
+    260px;
+
+  max-width:
+    80%;
+
+  margin-top:
+    28px;
+
+  animation:
+    splashSlideUp 0.65s 0.40s ease both;
+}
+
+
+/* Loader background */
+
+.loader-bar {
+  width:
+    100%;
+
+  height:
+    4px;
+
+  background:
+    rgba(255, 255, 255, 0.10);
+
+  border-radius:
+    50px;
+
+  overflow:
+    hidden;
+}
+
+
+/* Loader progress */
+
+.loader-fill {
+  height:
+    100%;
+
+  width:
+    0%;
+
+  background:
+    #6366F1;
+
+  border-radius:
+    50px;
+
+  transition:
+    width 0.3s ease;
+}
+
+
+/* Loader message */
+
+.loader-text {
+  margin-top:
+    11px;
+
+  font-size:
+    0.78rem;
+
+  font-weight:
+    400;
+
+  color:
+    #7F899B;
+
+  text-align:
+    center;
+
+  letter-spacing:
+    0.01em;
+}
+
+
+/* ============================================
+   11. SPLASH ANIMATION
+   ============================================ */
+
+@keyframes splashSlideUp {
+
+  from {
+    opacity:
+      0;
+
+    transform:
+      translateY(12px);
+  }
+
+  to {
+    opacity:
+      1;
+
+    transform:
+      translateY(0);
+  }
+
+}
+
+
+/* ============================================
+   12. RESPONSIVE — TABLET
+   ============================================ */
+
+@media (max-width: 768px) {
+
+  .splash-content {
+    padding:
+      32px 20px;
+  }
+
+
+  .splash-title {
+    font-size:
+      2rem;
+  }
+
+
+  .splash-tagline {
+    font-size:
+      0.92rem;
+  }
+
+
+  .splash-logo {
+    width:
+      104px;
+
+    height:
+      104px;
+  }
+
+
+  .logo-ring-1 {
+    width:
+      90px;
+
+    height:
+      90px;
+  }
+
+
+  .logo-ring-2 {
+    width:
+      104px;
+
+    height:
+      104px;
+  }
+
+}
+
+
+/* ============================================
+   13. RESPONSIVE — MOBILE
+   ============================================ */
+
+@media (max-width: 480px) {
+
+  .splash-content {
+    padding:
+      28px 18px;
+
+    gap:
+      12px;
+  }
+
+
+  .splash-logo {
+    width:
+      96px;
+
+    height:
+      96px;
+
+    margin-bottom:
+      6px;
+  }
+
+
+  .logo-icon,
+  .splash-logo svg {
+    width:
+      68px;
+
+    height:
+      68px;
+  }
+
+
+  .logo-ring-1 {
+    width:
+      84px;
+
+    height:
+      84px;
+  }
+
+
+  .logo-ring-2 {
+    width:
+      96px;
+
+    height:
+      96px;
+  }
+
+
+  .splash-title {
+    font-size:
+      1.8rem;
+  }
+
+
+  .splash-tagline {
+    font-size:
+      0.88rem;
+
+    max-width:
+      300px;
+  }
+
+
+  .splash-loader {
+    width:
+      220px;
+
+    margin-top:
+      24px;
+  }
+
+
+  .loader-text {
+    font-size:
+      0.74rem;
+  }
+
+}
+
+
+/* ============================================
+   14. REDUCED MOTION ACCESSIBILITY
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .particle,
+  .logo-ring,
+  .splash-logo svg,
+  .splash-title,
+  .splash-tagline,
+  .splash-loader {
+
+    animation:
+      none !important;
+
+  }
+
+}

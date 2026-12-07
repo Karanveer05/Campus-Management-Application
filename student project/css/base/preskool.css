@@ -1,0 +1,243 @@
+/* ============================================================
+   Campus — "Preskool-style" admin look.
+   Loaded after the legacy styles; overrides design tokens and key components only.
+   Light: white sidebar, blue accent, soft bordered cards. Dark values live in theme.css.
+   ============================================================ */
+
+:root {
+  --font: 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* colours measured from the Preskool Figma file */
+  --primary: #3D5EE1;
+  --primary-dark: #2E4BC4;
+  --primary-light: #506EE4;
+  --secondary: #05C3FB;
+  --accent: #E82646;
+  --success: #1ABE17;
+  --warning: #EAB300;
+  --danger: #E41F07;
+  --info: #05C3FB;
+
+  --bg: #F6F8FB;
+  --bg-card: #FFFFFF;
+  --bg-card2: #F4F6FA;
+  --bg-glass: rgba(255, 255, 255, .96);
+  --border: #E1E6EF;
+  --border-light: #E9EDF4;
+  --text-primary: #202C4B;
+  --text-secondary: #515B73;
+  --text-muted: #6F7890;
+
+  --sidebar-bg: #FFFFFF;
+  --sidebar-hover: #F4F6FA;
+  --sidebar-active: #3D5EE1;
+  --sidebar-text: #515B73;
+  --sidebar-text-active: #FFFFFF;
+
+  --radius: 6px;        /* the kit uses 5px corners almost everywhere */
+  --radius-sm: 5px;
+  --radius-lg: 8px;
+  --shadow-sm: 0 1px 2px rgba(32, 44, 75, .05);
+  --shadow: 0 4px 16px rgba(32, 44, 75, .07);
+  --shadow-lg: 0 14px 34px rgba(32, 44, 75, .12);
+  --sidebar-width: 256px;
+
+  /* tinted backgrounds used for pills and icon tiles */
+  --tint-blue: #E6ECFF; --tint-cyan: #E8FCFF; --tint-yellow: #FEF8EA; --tint-red: #FDE9ED; --tint-green: #E8F9E8;
+}
+
+body, button, input, select, textarea, [class] { font-family: var(--font); }
+h1, h2, h3, h4, .welcome-text h2, .topbar-title { font-family: var(--font); letter-spacing: -.01em; }
+body { background: var(--bg); color: var(--text-primary); }
+
+/* ---------- cards, buttons ---------- */
+.card { border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.card:hover { border-color: var(--border); box-shadow: var(--shadow-sm); }
+.btn { border-radius: var(--radius-sm); font-weight: 700; }
+.btn-primary { background: var(--primary); box-shadow: none; color: #fff; border: 1px solid var(--primary); }
+.btn-primary:hover { background: var(--primary-dark); box-shadow: none; transform: none; }
+.btn-secondary { background: var(--bg-card); border: 1px solid var(--border); color: var(--text-primary); }
+.btn-secondary:hover { background: var(--bg-card2); border-color: var(--primary); color: var(--primary); }
+.btn-danger { border-radius: var(--radius-sm); }
+.tabs { background: var(--bg-card2); border-radius: var(--radius); }
+.tab-btn.active { color: var(--primary); }
+
+/* ---------- brand mark ---------- */
+.brand-mark { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: var(--radius); flex: none;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: #fff; font-weight: 800; font-size: 1.05rem; }
+
+/* ---------- student sidebar ---------- */
+.sidebar { background: var(--sidebar-bg); border-right: 1px solid var(--border-light); box-shadow: none; }
+.sidebar-header { border-bottom: 1px solid var(--border-light); gap: 10px; }
+.sidebar-header span { color: var(--text-primary); font-weight: 800; font-size: 1.15rem; }
+.sidebar-close { color: var(--text-secondary); }
+.sidebar-profile { background: var(--bg-card2); border: 1px solid var(--border-light); border-radius: var(--radius); margin: 14px 12px; padding: 10px 12px; }
+.sidebar-name { color: var(--text-primary); font-weight: 800; }
+.sidebar-info { color: var(--text-muted); }
+.nav-item { color: var(--sidebar-text); border-radius: var(--radius-sm); font-weight: 700; }
+.nav-item:hover { background: var(--sidebar-hover); color: var(--primary); }
+.nav-item.active, .nav-item.active svg { background: var(--sidebar-active); color: var(--sidebar-text-active); }
+.nav-item.active { box-shadow: 0 4px 10px rgba(61, 94, 225, .25); }
+.nav-item.active svg { background: none; }
+.sidebar-footer { border-top: 1px solid var(--border-light); }
+.logout-btn { color: var(--danger); }
+.logout-btn:hover { background: color-mix(in srgb, var(--danger) 10%, transparent); color: var(--danger); }
+
+/* ---------- top bar ---------- */
+.topbar { background: var(--bg-card); border-bottom: 1px solid var(--border-light); box-shadow: none; }
+.topbar-title { font-size: 1.15rem; font-weight: 800; color: var(--text-primary); }
+.theme-toggle { border-radius: var(--radius); background: var(--bg-card); border: 1px solid var(--border); }
+
+/* ---------- page headers, banners ---------- */
+.page-hero { background: none; border: 0; padding: 22px 28px 4px; }
+.page-hero h1 { font-size: 1.35rem; font-weight: 800; color: var(--text-primary); }
+.page-hero p { color: var(--text-muted); }
+.page-body { padding-left: 28px; padding-right: 28px; }
+.welcome-banner { background: linear-gradient(120deg, #3D5EE1, #6F8AF0); border: 0; color: #fff; border-radius: var(--radius-lg); box-shadow: 0 10px 24px rgba(61, 94, 225, .22); }
+.welcome-banner::before { opacity: .22; }
+.welcome-text h2 { color: #fff; font-weight: 800; }
+.welcome-text p { color: rgba(255, 255, 255, .88); }
+.welcome-banner .mood-advice { background: rgba(255, 255, 255, .18); border-color: rgba(255, 255, 255, .35); color: #fff; }
+.section-title::before { background: var(--primary); }
+
+/* ---------- stat cards (shared by both panels) ---------- */
+.kpi { display: flex; align-items: center; gap: 14px; padding: 16px 18px; }
+.kpi-ico { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: var(--radius); font-size: 1.3rem; flex: none; }
+.tone-blue { background: var(--tint-blue); } .tone-teal { background: var(--tint-cyan); } .tone-amber { background: var(--tint-yellow); } .tone-rose { background: var(--tint-red); } .tone-green { background: var(--tint-green); }
+.kpi-body { min-width: 0; }
+.kpi-title { font-size: .78rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; }
+.kpi-val { font-size: 1.45rem; font-weight: 800; line-height: 1.25; color: var(--text-primary); overflow-wrap: anywhere; }
+.kpi-val.text { font-size: 1.02rem; }
+.kpi-sub { font-size: .82rem; color: var(--text-muted); }
+.portal-cards { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.campus-snap { padding: 20px 28px 0; }
+
+/* ---------- tables ---------- */
+table.data thead th { background: var(--bg-card2); color: var(--text-secondary); font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; }
+table.data tbody tr:hover { background: color-mix(in srgb, var(--primary) 4%, transparent); }
+.table-wrap { border: 1px solid var(--border-light); border-radius: var(--radius); background: var(--bg-card); }
+
+/* ---------- forms ---------- */
+.portal-field input, .portal-field select, .portal-field textarea { border-radius: var(--radius-sm); border-color: var(--border); }
+.portal-field input:focus, .portal-field select:focus, .portal-field textarea:focus { border-color: var(--primary); outline: 2px solid color-mix(in srgb, var(--primary) 22%, transparent); outline-offset: 0; }
+
+/* ---------- teacher panel: same sidebar layout as the student app ---------- */
+#teacher-screen.active { flex-direction: row; align-items: stretch; }
+.t-sidebar { position: sticky; top: 0; align-self: flex-start; width: var(--sidebar-width); flex: none; height: 100vh; display: flex; flex-direction: column;
+  background: var(--sidebar-bg); border-right: 1px solid var(--border-light); overflow-y: auto; }
+.t-brand { display: flex; align-items: center; gap: 10px; padding: 18px 20px; border-bottom: 1px solid var(--border-light); font-weight: 800; font-size: 1.15rem; color: var(--text-primary); }
+.t-profile { display: flex; align-items: center; gap: 10px; margin: 14px 12px; padding: 10px 12px; background: var(--bg-card2); border: 1px solid var(--border-light); border-radius: var(--radius); }
+.t-profile > div { min-width: 0; display: flex; flex-direction: column; }
+.t-profile #teacher-avatar { margin: 0; }
+.t-profile strong { font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.t-profile .muted { font-size: .76rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.t-nav { display: flex; flex-direction: column; gap: 4px; padding: 6px 12px; flex: 1; background: none; border: 0; overflow: visible; }
+.t-nav .tab-btn { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 11px 14px; border-radius: var(--radius-sm); background: none; border: 0;
+  color: var(--sidebar-text); font-weight: 700; font-size: .93rem; cursor: pointer; white-space: nowrap; box-shadow: none; }
+.t-nav .tab-btn:hover { background: var(--sidebar-hover); color: var(--primary); }
+.t-nav .tab-btn.active { background: var(--sidebar-active); color: var(--sidebar-text-active); box-shadow: 0 4px 10px rgba(61, 94, 225, .25); }
+.t-foot { padding: 12px; border-top: 1px solid var(--border-light); }
+.t-foot .btn { width: 100%; color: var(--danger); }
+.t-main { flex: 1; min-width: 0; display: flex; flex-direction: column; min-height: 100vh; }
+.t-main .portal-topbar { position: sticky; top: 0; z-index: 20; height: var(--topbar-height, 64px); padding: 0 28px; background: var(--bg-card); border-bottom: 1px solid var(--border-light); }
+.t-main .portal-topbar h1 { font-size: 1.15rem; font-weight: 800; }
+.t-main .portal-main { max-width: none; width: 100%; padding: 24px 28px 40px; }
+@media (max-width: 900px) {
+  #teacher-screen.active, #owner-screen.active { flex-direction: column; }
+  .t-sidebar { position: static; width: 100%; height: auto; flex-direction: row; align-items: center; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--border-light); }
+  .t-brand { border: 0; padding: 10px 14px; } .t-brand span:last-child, .t-profile, .t-foot { display: none; }
+  .t-nav { flex-direction: row; padding: 6px; } .t-nav .tab-btn { width: auto; padding: 9px 12px; }
+  .t-main .portal-topbar, .t-main .portal-main { padding-left: 14px; padding-right: 14px; }
+}
+
+/* ---------- login: split screen ---------- */
+#portal-auth-screen.active { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); padding: 0; min-height: 100vh; align-items: stretch; }
+.auth-hero { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 22px; padding: 56px 64px; color: #fff; overflow: hidden;
+  background: linear-gradient(140deg, #2E4BC4 0%, #3D5EE1 55%, #6F8AF0 100%); }
+.auth-hero::before, .auth-hero::after { content: ''; position: absolute; border-radius: 50%; background: rgba(255, 255, 255, .08); }
+.auth-hero::before { width: 380px; height: 380px; right: -120px; top: -110px; } .auth-hero::after { width: 260px; height: 260px; left: -90px; bottom: -80px; }
+.auth-hero > * { position: relative; z-index: 1; }
+.auth-hero .brand-mark { background: #fff; color: var(--primary); width: 44px; height: 44px; font-size: 1.3rem; }
+.auth-brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.4rem; }
+.auth-hero h2 { font-size: 2.1rem; line-height: 1.2; font-weight: 800; color: #fff; max-width: 440px; }
+.auth-hero p { color: rgba(255, 255, 255, .88); max-width: 420px; }
+.auth-hero ul { list-style: none; display: grid; gap: 12px; padding: 0; }
+.auth-hero li { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.auth-hero li span { display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; border-radius: 8px; background: rgba(255, 255, 255, .18); }
+#portal-auth-screen .portal-box { align-self: center; justify-self: center; max-width: 440px; border: 0; box-shadow: none; background: transparent; padding: 32px; }
+#portal-auth-screen .portal-box h1 { font-size: 1.7rem; font-weight: 800; }
+#portal-auth-screen .theme-toggle-float { z-index: 5; }
+@media (max-width: 900px) {
+  #portal-auth-screen.active { grid-template-columns: 1fr; }
+  .auth-hero { padding: 26px 24px; gap: 8px; } .auth-hero h2, .auth-hero p, .auth-hero ul { display: none; }
+}
+
+/* ---------- fixes found by looking at screenshots ---------- */
+.sidebar-header .brand-mark { width: 36px; height: 36px; flex: none; color: #fff; font-size: 1.05rem; }
+.sidebar-header { white-space: nowrap; }
+.t-nav { justify-content: flex-start; align-content: flex-start; flex: 1 1 auto; }
+.t-nav .tab-btn { flex: none; }
+.portal-cards { grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); }
+.welcome-banner p[style*="danger"] { color: #FFE2A8 !important; font-weight: 700; }
+.main-content { min-width: 0; }                                   /* the student content column may shrink to the phone; wide tables scroll inside their own box */
+.main-content > * { min-width: 0; max-width: 100%; }
+
+/* ============ Preskool shell refinements (from the reference screenshots) ============ */
+.nav-section { padding: 14px 14px 6px; font-size: .72rem; font-weight: 800; color: var(--text-muted); letter-spacing: .03em; }
+.sidebar-nav { padding: 0 12px 12px; }
+.nav-item { gap: 10px; }
+.nav-item svg { width: 28px; height: 28px; padding: 6px; border-radius: 7px; background: var(--bg-card2); box-sizing: border-box; flex: none; }
+.nav-item:hover svg { background: color-mix(in srgb, var(--primary) 14%, transparent); }
+.nav-item.active { background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); box-shadow: none; }
+.nav-item.active svg { background: var(--primary); color: #fff; }
+.t-nav .tab-btn { gap: 10px; }
+.nav-ico { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 7px; background: var(--bg-card2); font-size: .9rem; flex: none; }
+.t-nav .tab-btn:hover .nav-ico { background: color-mix(in srgb, var(--primary) 14%, transparent); }
+.t-nav .tab-btn.active { background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); box-shadow: none; }
+.t-nav .tab-btn.active .nav-ico { background: var(--primary); }
+.t-nav .nav-section { padding-left: 4px; }
+
+.topbar { gap: 14px; }
+.topbar-title { display: none; }
+.quick-search { position: relative; display: flex; align-items: center; gap: 8px; width: min(360px, 100%); height: 40px; padding: 0 10px 0 12px; margin-right: auto;
+  border: 1px solid var(--border); border-radius: 8px; background: var(--bg-card); color: var(--text-muted); }
+.quick-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text-primary); font: inherit; }
+.quick-search:focus-within { border-color: var(--primary); }
+.quick-search kbd { font: inherit; font-size: .7rem; padding: 2px 6px; border: 1px solid var(--border); border-radius: 5px; color: var(--text-muted); }
+.qn-list { display: none; position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 60; padding: 6px; background: var(--bg-card);
+  border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+.qn-list.open { display: block; }
+.qn-item { display: block; width: 100%; text-align: left; padding: 9px 12px; border: 0; border-radius: 6px; background: none; color: var(--text-primary); cursor: pointer; font: inherit; font-weight: 700; }
+.qn-item.on, .qn-item:hover { background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); }
+.qn-none { padding: 10px 12px; color: var(--text-muted); font-size: .85rem; }
+.top-avatar { display: inline-flex; border: 0; padding: 0; background: none; border-radius: 50%; cursor: pointer; }
+.top-avatar:empty { display: none; }
+.t-main .portal-topbar { gap: 14px; }
+@media (max-width: 700px) {
+  .topbar-title { display: block; } .quick-search { display: none; }
+  .t-main .portal-topbar .quick-search { display: none; }
+}
+:root[data-theme="dark"] .quick-search input { background: transparent; border: 0; }
+
+/* The kit's bright status colours are used as-is for fills/dots; for text on white they are darkened a little for contrast. */
+.text-success, .chip-success, .chip.pill.chip-success { color: color-mix(in srgb, var(--success) 72%, #000); }
+.text-warning, .chip-warning, .chip.pill.chip-warning { color: color-mix(in srgb, var(--warning) 62%, #000); }
+.chip-info, .chip.pill.chip-info { color: color-mix(in srgb, var(--info) 66%, #000); }
+.chip.pill.chip-success { background: var(--tint-green); } .chip.pill.chip-danger { background: var(--tint-red); }
+.chip.pill.chip-warning { background: var(--tint-yellow); } .chip.pill.chip-info { background: var(--tint-cyan); } .chip.pill.chip-primary { background: var(--tint-blue); }
+:root[data-theme="dark"] .chip.pill.chip-success, :root[data-theme="dark"] .chip.pill.chip-danger, :root[data-theme="dark"] .chip.pill.chip-warning,
+:root[data-theme="dark"] .chip.pill.chip-info, :root[data-theme="dark"] .chip.pill.chip-primary { background: color-mix(in srgb, currentColor 16%, transparent); }
+:root[data-theme="dark"] .chip-success, :root[data-theme="dark"] .text-success { color: var(--success); }
+:root[data-theme="dark"] .chip-warning, :root[data-theme="dark"] .text-warning { color: var(--warning); }
+:root[data-theme="dark"] .chip-info { color: var(--info); }
+
+/* phone app: the install button, and room for the phone's notch / home bar when it runs full screen */
+.pwa-install { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 900; box-shadow: 0 6px 18px rgba(61, 94, 225, .35); }
+@media (display-mode: standalone) { .portal-topbar, .topbar { padding-top: env(safe-area-inset-top); } }
+
+/* "Another account (new tab)": sign in as someone else in a new tab while staying signed in here */
+.t-foot .other-acct { color: var(--primary); margin-bottom: 6px; white-space: normal; }
+.sidebar-footer .other-acct { color: var(--primary); font-size: .85rem; }
+@media (max-width: 900px) { .t-foot .other-acct { display: none; } }
+
+/* a sign-in / sign-up field that still needs something */
+#portal-auth-screen [aria-invalid="true"] { border-color: var(--danger); outline: 2px solid color-mix(in srgb, var(--danger) 25%, transparent); }

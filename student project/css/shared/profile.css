@@ -1,0 +1,26 @@
+/* Profile page, avatars, teacher directory */
+.avatar { display: inline-flex; align-items: center; justify-content: center; flex: none; width: var(--s, 40px); height: var(--s, 40px); border-radius: 50%;
+  background: var(--primary) center / cover no-repeat; color: #fff; font-weight: 700; font-size: calc(var(--s, 40px) * .36); overflow: hidden; user-select: none; }
+#sidebar-avatar, #teacher-avatar { display: inline-flex; background: none; }
+#teacher-avatar { margin-right: 12px; }
+
+.profile-head { display: flex; align-items: center; gap: 20px; padding: 20px; margin-bottom: 18px; flex-wrap: wrap; }
+.profile-who h2 { margin-bottom: 2px; }
+.profile-photo-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+.profile-photo-actions label.btn { cursor: pointer; }
+.profile-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 18px; align-items: start; }
+.profile-side .card { margin-bottom: 18px; }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 8px 0 10px; font-size: .9rem; }
+.kv dt { color: var(--text-muted); } .kv dd { margin: 0; font-weight: 600; word-break: break-word; }
+.lock { font-size: .8rem; }
+.mentor-card { display: flex; align-items: center; gap: 12px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.tdir-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin-top: 8px; }
+.tdir-card { padding: 18px; }
+.tdir-top { display: flex; align-items: center; gap: 12px; }
+@media (max-width: 860px) { .profile-grid { grid-template-columns: 1fr; } }
+
+/* Items that only work with a server login are hidden in offline demo mode */
+body:not(.server-session) [data-server-only] { display: none !important; }

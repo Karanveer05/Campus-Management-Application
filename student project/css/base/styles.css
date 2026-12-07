@@ -1,0 +1,3493 @@
+/* ============================================
+   SMART STUDENT LIFE PLANNER — GLOBAL STYLES
+   Professional Light Theme
+   ============================================ */
+
+
+/* ============================================
+   1. DESIGN SYSTEM
+   ============================================ */
+
+:root {
+
+  /* ---------- Brand Colors ---------- */
+
+  --primary: #5B5FEF;
+  --primary-dark: #4B4FD8;
+  --primary-light: #7A7EF5;
+
+  --secondary: #22B8B5;
+  --accent: #E85D75;
+
+
+  /* ---------- Status Colors ---------- */
+
+  --success: #16A34A;
+  --warning: #D97706;
+  --danger: #DC2626;
+  --info: #2563EB;
+
+
+  /* ---------- Main Backgrounds ---------- */
+
+  --bg: #F7F8FC;
+
+  --bg-card: #FFFFFF;
+
+  --bg-card2: #F3F4F8;
+
+  --bg-glass: rgba(255, 255, 255, 0.94);
+
+
+  /* ---------- Sidebar ---------- */
+
+  --sidebar-bg: #111827;
+
+  --sidebar-hover: rgba(255, 255, 255, 0.06);
+
+  --sidebar-active: rgba(91, 95, 239, 0.18);
+
+  --sidebar-text: #AEB6C5;
+
+  --sidebar-text-active: #FFFFFF;
+
+
+  /* ---------- Borders ---------- */
+
+  --border: #DDE1EA;
+
+  --border-light: #E7E9F0;
+
+
+  /* ---------- Text ---------- */
+
+  --text-primary: #172033;
+
+  --text-secondary: #667085;
+
+  --text-muted: #98A2B3;
+
+
+  /* ---------- Layout ---------- */
+
+  --sidebar-width: 260px;
+
+  --topbar-height: 64px;
+
+
+  /* ---------- Border Radius ---------- */
+
+  --radius: 12px;
+
+  --radius-sm: 8px;
+
+  --radius-lg: 16px;
+
+
+  /* ---------- Shadows ---------- */
+
+  --shadow-sm:
+    0 1px 3px rgba(16, 24, 40, 0.06);
+
+  --shadow:
+    0 4px 14px rgba(16, 24, 40, 0.08);
+
+  --shadow-lg:
+    0 12px 30px rgba(16, 24, 40, 0.12);
+
+  --shadow-glow:
+    0 6px 20px rgba(91, 95, 239, 0.12);
+
+
+  /* ---------- Transition ---------- */
+
+  --transition:
+    all 0.2s ease;
+}
+
+
+/* ============================================
+   2. RESET
+   ============================================ */
+
+*,
+*::before,
+*::after {
+
+  box-sizing: border-box;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+
+body {
+
+  font-family: "Inter", sans-serif;
+
+  background: var(--bg);
+
+  color: var(--text-primary);
+
+  min-height: 100vh;
+
+  overflow-x: hidden;
+
+  line-height: 1.6;
+
+}
+
+
+/* ============================================
+   3. TYPOGRAPHY
+   ============================================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+  color: var(--text-primary);
+
+}
+
+
+h1,
+h2 {
+
+  font-family: "Outfit", sans-serif;
+
+}
+
+
+p {
+
+  color: var(--text-secondary);
+
+}
+
+
+button,
+input,
+select,
+textarea {
+
+  font-family: "Inter", sans-serif;
+
+}
+
+
+/* ============================================
+   4. SCROLLBAR
+   ============================================ */
+
+::-webkit-scrollbar {
+
+  width: 6px;
+
+  height: 6px;
+
+}
+
+
+::-webkit-scrollbar-track {
+
+  background: transparent;
+
+}
+
+
+::-webkit-scrollbar-thumb {
+
+  background: #C6CBD5;
+
+  border-radius: 10px;
+
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+  background: #AAB1BE;
+
+}
+
+
+/* ============================================
+   5. SCREEN SYSTEM
+   ============================================ */
+
+.screen {
+
+  width: 100%;
+
+  min-height: 100vh;
+
+}
+
+
+.screen.hidden {
+
+  display: none !important;
+
+}
+
+
+.screen.active {
+
+  display: flex;
+
+}
+
+
+/* ============================================
+   6. PAGE SYSTEM
+   ============================================ */
+
+.page {
+
+  width: 100%;
+
+}
+
+
+.page.hidden {
+
+  display: none !important;
+
+}
+
+
+.page.active {
+
+  display: block;
+
+}
+
+
+/* ============================================
+   7. CARDS
+   ============================================ */
+
+.card {
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-light);
+
+  border-radius: var(--radius);
+
+  padding: 20px;
+
+  transition: var(--transition);
+
+}
+
+
+.card:hover {
+
+  border-color: var(--border);
+
+  box-shadow: var(--shadow);
+
+}
+
+
+.card-glow {
+
+  box-shadow: var(--shadow-glow);
+
+}
+
+
+/* ============================================
+   8. GLASS EFFECT
+   ============================================ */
+
+.glass {
+
+  background: var(--bg-glass);
+
+  backdrop-filter: blur(12px);
+
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid var(--border-light);
+
+}
+
+
+/* ============================================
+   9. BUTTONS
+   ============================================ */
+
+.btn {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+
+  padding: 11px 22px;
+
+
+  border-radius: var(--radius-sm);
+
+  border: none;
+
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 0.9rem;
+
+  font-weight: 600;
+
+
+  cursor: pointer;
+
+  transition: var(--transition);
+
+}
+
+
+/* ---------- Primary Button ---------- */
+
+.btn-primary {
+
+  background: var(--primary);
+
+  color: #FFFFFF;
+
+  box-shadow:
+    0 2px 6px rgba(91, 95, 239, 0.18);
+
+}
+
+
+.btn-primary:hover {
+
+  background: var(--primary-dark);
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 4px 10px rgba(91, 95, 239, 0.20);
+
+}
+
+
+.btn-primary:active {
+
+  transform: translateY(0);
+
+}
+
+
+/* ---------- Secondary Button ---------- */
+
+.btn-secondary {
+
+  background: var(--bg-card);
+
+  color: var(--text-primary);
+
+  border: 1px solid var(--border);
+
+}
+
+
+.btn-secondary:hover {
+
+  background: var(--bg-card2);
+
+  border-color: #C9CED8;
+
+}
+
+
+/* ---------- Status Buttons ---------- */
+
+.btn-danger {
+
+  background: var(--danger);
+
+  color: #FFFFFF;
+
+}
+
+
+.btn-success {
+
+  background: var(--success);
+
+  color: #FFFFFF;
+
+}
+
+
+.btn-warning {
+
+  background: var(--warning);
+
+  color: #FFFFFF;
+
+}
+
+
+/* ---------- Small Button ---------- */
+
+.btn-sm {
+
+  padding: 7px 14px;
+
+  font-size: 0.82rem;
+
+  border-radius: 7px;
+
+}
+
+
+/* ---------- Icon Button ---------- */
+
+.btn-icon {
+
+  padding: 9px;
+
+  border-radius: 8px;
+
+  aspect-ratio: 1;
+
+}
+
+
+.full-width {
+
+  width: 100%;
+
+}
+
+
+/* ---------- Link Button ---------- */
+
+.btn-link {
+
+  background: none;
+
+  border: none;
+
+  color: var(--primary);
+
+  cursor: pointer;
+
+  font-size: 0.875rem;
+
+  font-family: "Inter", sans-serif;
+
+  font-weight: 500;
+
+  text-decoration: none;
+
+}
+
+
+.btn-link:hover {
+
+  color: var(--primary-dark);
+
+  text-decoration: underline;
+
+  text-underline-offset: 3px;
+
+}
+
+
+/* ============================================
+   10. FORM ELEMENTS
+   ============================================ */
+
+.input-group {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+
+}
+
+
+.input-group label {
+
+  font-size: 0.82rem;
+
+  font-weight: 600;
+
+  color: var(--text-secondary);
+
+}
+
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="url"],
+select,
+textarea {
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius-sm);
+
+  color: var(--text-primary);
+
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 0.9rem;
+
+
+  padding: 11px 14px;
+
+
+  transition: var(--transition);
+
+
+  width: 100%;
+
+  outline: none;
+
+}
+
+
+input:hover,
+select:hover,
+textarea:hover {
+
+  border-color: #C6CBD5;
+
+}
+
+
+input:focus,
+select:focus,
+textarea:focus {
+
+  border-color: var(--primary);
+
+  box-shadow:
+    0 0 0 3px rgba(91, 95, 239, 0.10);
+
+}
+
+
+input::placeholder,
+textarea::placeholder {
+
+  color: var(--text-muted);
+
+}
+
+
+select option {
+
+  background: var(--bg-card);
+
+  color: var(--text-primary);
+
+}
+
+
+textarea {
+
+  resize: vertical;
+
+  min-height: 80px;
+
+}
+
+
+/* ---------- Form Layout ---------- */
+
+.form-row {
+
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 16px;
+
+}
+
+
+.form-grid-3 {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 16px;
+
+}
+
+
+/* ============================================
+   11. BADGES
+   ============================================ */
+
+.badge {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  padding: 4px 10px;
+
+  border-radius: 50px;
+
+  font-size: 0.75rem;
+
+  font-weight: 600;
+
+}
+
+
+.badge-primary {
+
+  background:
+    rgba(91, 95, 239, 0.10);
+
+  color: var(--primary);
+
+}
+
+
+.badge-success {
+
+  background:
+    rgba(22, 163, 74, 0.10);
+
+  color: var(--success);
+
+}
+
+
+.badge-warning {
+
+  background:
+    rgba(217, 119, 6, 0.10);
+
+  color: var(--warning);
+
+}
+
+
+.badge-danger {
+
+  background:
+    rgba(220, 38, 38, 0.10);
+
+  color: var(--danger);
+
+}
+
+
+.badge-info {
+
+  background:
+    rgba(37, 99, 235, 0.10);
+
+  color: var(--info);
+
+}
+
+
+.badge-secondary {
+
+  background: var(--bg-card2);
+
+  color: var(--text-secondary);
+
+}
+
+
+/* ============================================
+   12. PROGRESS BARS
+   ============================================ */
+
+.progress-bar {
+
+  height: 7px;
+
+  background: var(--bg-card2);
+
+  border-radius: 50px;
+
+  overflow: hidden;
+
+}
+
+
+.progress-fill {
+
+  height: 100%;
+
+  border-radius: 50px;
+
+  background: var(--primary);
+
+  transition: width 0.8s ease;
+
+}
+
+
+.progress-fill.danger {
+
+  background: var(--danger);
+
+}
+
+
+.progress-fill.success {
+
+  background: var(--success);
+
+}
+
+
+.progress-fill.warning {
+
+  background: var(--warning);
+
+}
+
+
+/* ============================================
+   13. PAGE HEADER
+   ============================================ */
+
+.page-hero {
+
+  background: var(--bg);
+
+  border-bottom:
+    1px solid var(--border-light);
+
+
+  padding:
+    28px 28px 22px;
+
+
+  position: relative;
+
+}
+
+
+.page-hero h1 {
+
+  font-family: "Outfit", sans-serif;
+
+  font-size: 1.6rem;
+
+  font-weight: 700;
+
+  color: var(--text-primary);
+
+  margin-bottom: 4px;
+
+}
+
+
+.page-hero p {
+
+  color: var(--text-secondary);
+
+  font-size: 0.9rem;
+
+}
+
+
+.page-body {
+
+  padding: 24px 28px;
+
+}
+
+
+/* ============================================
+   14. SECTION TITLE
+   ============================================ */
+
+.section-title {
+
+  font-size: 1.05rem;
+
+  font-weight: 650;
+
+  margin-bottom: 14px;
+
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+}
+
+
+.section-title::before {
+
+  content: "";
+
+
+  display: block;
+
+
+  width: 3px;
+
+  height: 18px;
+
+
+  background: var(--primary);
+
+  border-radius: 4px;
+
+}
+
+
+/* ============================================
+   15. GRID LAYOUTS
+   ============================================ */
+
+.grid-2 {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 16px;
+
+}
+
+
+.grid-3 {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 16px;
+
+}
+
+
+.grid-4 {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 16px;
+
+}
+
+
+.grid-auto {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fill,
+      minmax(280px, 1fr)
+    );
+
+  gap: 16px;
+
+}
+
+
+/* ============================================
+   16. TOAST NOTIFICATIONS
+   ============================================ */
+
+#toast-container {
+
+  position: fixed;
+
+  bottom: 24px;
+
+  right: 24px;
+
+
+  z-index: 9999;
+
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+}
+
+
+.toast {
+
+  background: var(--bg-card);
+
+  border:
+    1px solid var(--border-light);
+
+
+  color: var(--text-primary);
+
+
+  padding:
+    13px 18px;
+
+
+  border-radius:
+    var(--radius-sm);
+
+
+  font-size: 0.875rem;
+
+  font-weight: 500;
+
+
+  box-shadow: var(--shadow-lg);
+
+
+  min-width: 280px;
+
+  max-width: 380px;
+
+
+  animation:
+    toastIn 0.3s ease;
+
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+}
+
+
+.toast.success {
+
+  border-left:
+    3px solid var(--success);
+
+}
+
+
+.toast.error {
+
+  border-left:
+    3px solid var(--danger);
+
+}
+
+
+.toast.info {
+
+  border-left:
+    3px solid var(--info);
+
+}
+
+
+.toast.warning {
+
+  border-left:
+    3px solid var(--warning);
+
+}
+
+
+@keyframes toastIn {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateX(40px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateX(0);
+
+  }
+
+}
+
+
+/* ============================================
+   17. MODAL
+   ============================================ */
+
+.modal-container {
+
+  position: fixed;
+
+  inset: 0;
+
+
+  z-index: 9000;
+
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+
+  padding: 20px;
+
+}
+
+
+.modal-container.hidden {
+
+  display: none !important;
+
+}
+
+
+.modal-backdrop {
+
+  position: absolute;
+
+  inset: 0;
+
+
+  background:
+    rgba(15, 23, 42, 0.42);
+
+
+  backdrop-filter:
+    blur(4px);
+
+}
+
+
+.modal-box {
+
+  position: relative;
+
+
+  background:
+    var(--bg-card);
+
+
+  border:
+    1px solid var(--border-light);
+
+
+  border-radius:
+    var(--radius-lg);
+
+
+  padding: 28px;
+
+
+  width: 100%;
+
+  max-width: 560px;
+
+  max-height: 85vh;
+
+
+  overflow-y: auto;
+
+
+  box-shadow:
+    var(--shadow-lg);
+
+
+  animation:
+    modalIn 0.25s ease;
+
+}
+
+
+@keyframes modalIn {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      scale(0.96)
+      translateY(12px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      scale(1)
+      translateY(0);
+
+  }
+
+}
+
+
+.modal-title {
+
+  font-family:
+    "Outfit",
+    sans-serif;
+
+
+  font-size:
+    1.25rem;
+
+
+  font-weight:
+    700;
+
+
+  margin-bottom:
+    20px;
+
+
+  padding-bottom:
+    14px;
+
+
+  border-bottom:
+    1px solid var(--border-light);
+
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  gap:
+    8px;
+
+}
+
+
+.modal-actions {
+
+  display:
+    flex;
+
+
+  gap:
+    10px;
+
+
+  justify-content:
+    flex-end;
+
+
+  margin-top:
+    20px;
+
+}
+
+
+/* ============================================
+   18. CHIPS
+   ============================================ */
+
+.chip-group {
+
+  display:
+    flex;
+
+
+  flex-wrap:
+    wrap;
+
+
+  gap:
+    8px;
+
+}
+
+
+.chip {
+
+  padding:
+    6px 14px;
+
+
+  border-radius:
+    50px;
+
+
+  font-size:
+    0.8rem;
+
+
+  font-weight:
+    500;
+
+
+  background:
+    var(--bg-card);
+
+
+  border:
+    1px solid var(--border);
+
+
+  color:
+    var(--text-secondary);
+
+
+  cursor:
+    pointer;
+
+
+  transition:
+    var(--transition);
+
+}
+
+
+.chip:hover {
+
+  border-color:
+    var(--primary);
+
+
+  color:
+    var(--primary);
+
+
+  background:
+    rgba(91, 95, 239, 0.05);
+
+}
+
+
+.chip.active {
+
+  background:
+    rgba(91, 95, 239, 0.10);
+
+
+  border-color:
+    var(--primary);
+
+
+  color:
+    var(--primary);
+
+}
+
+
+/* ============================================
+   19. PRIORITY COLORS
+   ============================================ */
+
+.priority-high {
+
+  color:
+    var(--danger);
+
+}
+
+
+.priority-medium {
+
+  color:
+    var(--warning);
+
+}
+
+
+.priority-low {
+
+  color:
+    var(--success);
+
+}
+
+
+/* ============================================
+   20. EMPTY STATE
+   ============================================ */
+
+.empty-state {
+
+  text-align:
+    center;
+
+
+  padding:
+    48px 24px;
+
+
+  display:
+    flex;
+
+
+  flex-direction:
+    column;
+
+
+  align-items:
+    center;
+
+
+  gap:
+    10px;
+
+}
+
+
+.empty-state .empty-icon {
+
+  font-size:
+    2.5rem;
+
+
+  opacity:
+    0.55;
+
+}
+
+
+.empty-state h3 {
+
+  font-size:
+    1.05rem;
+
+
+  color:
+    var(--text-primary);
+
+}
+
+
+.empty-state p {
+
+  font-size:
+    0.85rem;
+
+
+  color:
+    var(--text-muted);
+
+}
+
+
+/* ============================================
+   21. SIDEBAR OVERLAY
+   ============================================ */
+
+.sidebar-overlay {
+
+  position:
+    fixed;
+
+
+  inset:
+    0;
+
+
+  z-index:
+    199;
+
+
+  background:
+    rgba(15, 23, 42, 0.45);
+
+}
+
+
+.sidebar-overlay.hidden {
+
+  display:
+    none !important;
+
+}
+
+
+/* ============================================
+   22. MAIN LAYOUT
+   ============================================ */
+
+#app-screen {
+
+  display:
+    flex;
+
+
+  min-height:
+    100vh;
+
+}
+
+
+.main-content {
+
+  flex:
+    1;
+
+
+  margin-left:
+    var(--sidebar-width);
+
+
+  display:
+    flex;
+
+
+  flex-direction:
+    column;
+
+
+  min-height:
+    100vh;
+
+
+  background:
+    var(--bg);
+
+
+  transition:
+    margin 0.3s;
+
+}
+
+
+/* ============================================
+   23. SIDEBAR
+   ============================================ */
+
+.sidebar {
+
+  position:
+    fixed;
+
+
+  left:
+    0;
+
+
+  top:
+    0;
+
+
+  bottom:
+    0;
+
+
+  width:
+    var(--sidebar-width);
+
+
+  z-index:
+    200;
+
+
+  background:
+    var(--sidebar-bg);
+
+
+  border-right:
+    1px solid rgba(255,255,255,0.06);
+
+
+  display:
+    flex;
+
+
+  flex-direction:
+    column;
+
+
+  overflow-y:
+    auto;
+
+
+  transition:
+    transform 0.3s ease;
+
+}
+
+
+/* ---------- Sidebar Header ---------- */
+
+.sidebar-header {
+
+  padding:
+    18px 20px;
+
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  gap:
+    10px;
+
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.07);
+
+
+  background:
+    transparent;
+
+}
+
+
+.sidebar-header svg {
+
+  width:
+    30px;
+
+
+  height:
+    30px;
+
+}
+
+
+.sidebar-header span {
+
+  font-family:
+    "Outfit",
+    sans-serif;
+
+
+  font-size:
+    1.05rem;
+
+
+  font-weight:
+    700;
+
+
+  color:
+    #FFFFFF;
+
+
+  flex:
+    1;
+
+}
+
+
+.sidebar-close {
+
+  display:
+    none;
+
+
+  background:
+    none;
+
+
+  border:
+    none;
+
+
+  color:
+    #9CA3AF;
+
+
+  cursor:
+    pointer;
+
+
+  font-size:
+    1.1rem;
+
+
+  margin-left:
+    auto;
+
+}
+
+
+.sidebar-close:hover {
+
+  color:
+    #FFFFFF;
+
+}
+
+
+/* ---------- Sidebar Profile ---------- */
+
+.sidebar-profile {
+
+  padding:
+    16px 20px;
+
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  gap:
+    12px;
+
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.07);
+
+}
+
+
+.sidebar-avatar {
+
+  width:
+    42px;
+
+
+  height:
+    42px;
+
+
+  border-radius:
+    50%;
+
+
+  background:
+    var(--primary);
+
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  justify-content:
+    center;
+
+
+  flex-shrink:
+    0;
+
+
+  overflow:
+    hidden;
+
+}
+
+
+.sidebar-avatar img {
+
+  width:
+    100%;
+
+
+  height:
+    100%;
+
+
+  object-fit:
+    cover;
+
+}
+
+
+.sidebar-name {
+
+  font-weight:
+    600;
+
+
+  font-size:
+    0.9rem;
+
+
+  color:
+    #FFFFFF;
+
+}
+
+
+.sidebar-info {
+
+  font-size:
+    0.75rem;
+
+
+  color:
+    #8F98A8;
+
+
+  margin-top:
+    2px;
+
+}
+
+
+/* ============================================
+   24. SIDEBAR NAVIGATION
+   ============================================ */
+
+.sidebar-nav {
+
+  flex:
+    1;
+
+
+  padding:
+    12px 8px;
+
+
+  overflow-y:
+    auto;
+
+}
+
+
+.nav-item {
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  gap:
+    12px;
+
+
+  padding:
+    10px 12px;
+
+
+  width:
+    100%;
+
+
+  border:
+    none;
+
+
+  background:
+    none;
+
+
+  color:
+    var(--sidebar-text);
+
+
+  font-family:
+    "Inter",
+    sans-serif;
+
+
+  font-size:
+    0.875rem;
+
+
+  font-weight:
+    500;
+
+
+  cursor:
+    pointer;
+
+
+  transition:
+    var(--transition);
+
+
+  text-align:
+    left;
+
+
+  border-radius:
+    8px;
+
+
+  margin-bottom:
+    2px;
+
+}
+
+
+.nav-item svg {
+
+  flex-shrink:
+    0;
+
+}
+
+
+.nav-item:hover {
+
+  background:
+    var(--sidebar-hover);
+
+
+  color:
+    #FFFFFF;
+
+}
+
+
+.nav-item.active {
+
+  background:
+    var(--sidebar-active);
+
+
+  color:
+    #FFFFFF;
+
+}
+
+
+.nav-item.active svg {
+
+  color:
+    var(--primary-light);
+
+}
+
+
+/* ---------- Sidebar Footer ---------- */
+
+.sidebar-footer {
+
+  padding:
+    10px 8px;
+
+
+  border-top:
+    1px solid rgba(255,255,255,0.07);
+
+}
+
+
+.logout-btn {
+
+  color:
+    #F87171 !important;
+
+}
+
+
+.logout-btn:hover {
+
+  background:
+    rgba(220,38,38,0.12) !important;
+
+
+  color:
+    #FCA5A5 !important;
+
+}
+
+
+/* ============================================
+   25. TOP BAR
+   ============================================ */
+
+.topbar {
+
+  height:
+    var(--topbar-height);
+
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  padding:
+    0 24px;
+
+
+  gap:
+    16px;
+
+
+  background:
+    var(--bg-glass);
+
+
+  border-bottom:
+    1px solid var(--border-light);
+
+
+  box-shadow:
+    0 1px 2px rgba(16,24,40,0.03);
+
+
+  position:
+    sticky;
+
+
+  top:
+    0;
+
+
+  z-index:
+    100;
+
+
+  backdrop-filter:
+    blur(12px);
+
+}
+
+
+/* ---------- Menu Button ---------- */
+
+.menu-btn {
+
+  background:
+    none;
+
+
+  border:
+    none;
+
+
+  color:
+    var(--text-secondary);
+
+
+  cursor:
+    pointer;
+
+
+  padding:
+    6px;
+
+
+  border-radius:
+    8px;
+
+
+  display:
+    none;
+
+
+  transition:
+    var(--transition);
+
+}
+
+
+.menu-btn:hover {
+
+  background:
+    var(--bg-card2);
+
+
+  color:
+    var(--text-primary);
+
+}
+
+
+/* ---------- Topbar Title ---------- */
+
+.topbar-title {
+
+  font-family:
+    "Outfit",
+    sans-serif;
+
+
+  font-weight:
+    650;
+
+
+  font-size:
+    1.1rem;
+
+
+  color:
+    var(--text-primary);
+
+
+  flex:
+    1;
+
+}
+
+
+.topbar-actions {
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  gap:
+    10px;
+
+}
+
+
+/* ============================================
+   26. MOOD SELECTOR
+   ============================================ */
+
+.mood-selector {
+
+  position:
+    relative;
+
+}
+
+
+.mood-btn {
+
+  background:
+    var(--bg-card);
+
+
+  border:
+    1px solid var(--border);
+
+
+  border-radius:
+    8px;
+
+
+  padding:
+    6px 9px;
+
+
+  cursor:
+    pointer;
+
+
+  font-size:
+    1.05rem;
+
+
+  transition:
+    var(--transition);
+
+}
+
+
+.mood-btn:hover {
+
+  border-color:
+    var(--primary);
+
+
+  background:
+    rgba(91,95,239,0.04);
+
+}
+
+
+.mood-picker {
+
+  position:
+    absolute;
+
+
+  top:
+    calc(100% + 8px);
+
+
+  right:
+    0;
+
+
+  background:
+    var(--bg-card);
+
+
+  border:
+    1px solid var(--border-light);
+
+
+  border-radius:
+    var(--radius);
+
+
+  overflow:
+    hidden;
+
+
+  box-shadow:
+    var(--shadow-lg);
+
+
+  min-width:
+    160px;
+
+
+  z-index:
+    200;
+
+
+  padding:
+    5px;
+
+}
+
+
+.mood-picker button {
+
+  display:
+    flex;
+
+
+  width:
+    100%;
+
+
+  align-items:
+    center;
+
+
+  gap:
+    8px;
+
+
+  padding:
+    9px 12px;
+
+
+  border:
+    none;
+
+
+  border-radius:
+    7px;
+
+
+  background:
+    none;
+
+
+  color:
+    var(--text-primary);
+
+
+  cursor:
+    pointer;
+
+
+  font-size:
+    0.85rem;
+
+
+  transition:
+    background 0.2s;
+
+}
+
+
+.mood-picker button:hover {
+
+  background:
+    var(--bg-card2);
+
+}
+
+
+/* ============================================
+   27. NOTIFICATION BELL
+   ============================================ */
+
+.notification-bell {
+
+  position:
+    relative;
+
+
+  cursor:
+    pointer;
+
+
+  padding:
+    7px;
+
+
+  background:
+    var(--bg-card);
+
+
+  border:
+    1px solid var(--border);
+
+
+  border-radius:
+    8px;
+
+
+  transition:
+    var(--transition);
+
+
+  color:
+    var(--text-secondary);
+
+}
+
+
+.notification-bell:hover {
+
+  border-color:
+    var(--primary);
+
+
+  color:
+    var(--primary);
+
+}
+
+
+/* ---------- Notification Badge ---------- */
+
+.notif-badge {
+
+  position:
+    absolute;
+
+
+  top:
+    -5px;
+
+
+  right:
+    -5px;
+
+
+  background:
+    var(--danger);
+
+
+  color:
+    #FFFFFF;
+
+
+  font-size:
+    0.62rem;
+
+
+  font-weight:
+    700;
+
+
+  width:
+    17px;
+
+
+  height:
+    17px;
+
+
+  border-radius:
+    50%;
+
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  justify-content:
+    center;
+
+
+  border:
+    2px solid var(--bg-card);
+
+}
+
+
+/* ============================================
+   28. NOTIFICATION PANEL
+   ============================================ */
+
+.notif-panel {
+
+  position:
+    absolute;
+
+
+  top:
+    var(--topbar-height);
+
+
+  right:
+    24px;
+
+
+  width:
+    350px;
+
+
+  background:
+    var(--bg-card);
+
+
+  border:
+    1px solid var(--border-light);
+
+
+  border-radius:
+    var(--radius);
+
+
+  box-shadow:
+    var(--shadow-lg);
+
+
+  z-index:
+    150;
+
+
+  overflow:
+    hidden;
+
+}
+
+
+.notif-panel.hidden {
+
+  display:
+    none !important;
+
+}
+
+
+.notif-header {
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  justify-content:
+    space-between;
+
+
+  padding:
+    14px 18px;
+
+
+  border-bottom:
+    1px solid var(--border-light);
+
+}
+
+
+.notif-header h3 {
+
+  font-size:
+    0.95rem;
+
+
+  font-weight:
+    650;
+
+
+  color:
+    var(--text-primary);
+
+}
+
+
+.notif-header button {
+
+  background:
+    none;
+
+
+  border:
+    none;
+
+
+  color:
+    var(--primary);
+
+
+  cursor:
+    pointer;
+
+
+  font-size:
+    0.8rem;
+
+
+  font-weight:
+    500;
+
+}
+
+
+.notif-header button:hover {
+
+  color:
+    var(--primary-dark);
+
+}
+
+
+.notif-item {
+
+  display:
+    flex;
+
+
+  align-items:
+    flex-start;
+
+
+  gap:
+    12px;
+
+
+  padding:
+    14px 18px;
+
+
+  border-bottom:
+    1px solid var(--border-light);
+
+
+  transition:
+    background 0.2s;
+
+}
+
+
+.notif-item:last-child {
+
+  border-bottom:
+    none;
+
+}
+
+
+.notif-item:hover {
+
+  background:
+    #FAFAFC;
+
+}
+
+
+.notif-icon {
+
+  font-size:
+    1.15rem;
+
+
+  margin-top:
+    2px;
+
+}
+
+
+.notif-text p {
+
+  font-size:
+    0.84rem;
+
+
+  line-height:
+    1.45;
+
+
+  color:
+    var(--text-primary);
+
+}
+
+
+.notif-text span {
+
+  font-size:
+    0.74rem;
+
+
+  color:
+    var(--text-muted);
+
+}
+
+
+/* ============================================
+   29. MOOD BAR
+   ============================================ */
+
+.mood-bar {
+
+  padding:
+    9px 28px;
+
+
+  font-size:
+    0.82rem;
+
+
+  display:
+    flex;
+
+
+  align-items:
+    center;
+
+
+  gap:
+    8px;
+
+
+  background:
+    #FFF9EB;
+
+
+  color:
+    #8A5A00;
+
+
+  border-bottom:
+    1px solid #F6E8BE;
+
+}
+
+
+.mood-bar.hidden {
+
+  display:
+    none !important;
+
+}
+
+
+/* ============================================
+   30. TAB SYSTEM
+   ============================================ */
+
+.tabs {
+
+  display:
+    flex;
+
+
+  gap:
+    4px;
+
+
+  background:
+    #ECEEF4;
+
+
+  border-radius:
+    var(--radius-sm);
+
+
+  padding:
+    4px;
+
+
+  margin-bottom:
+    20px;
+
+}
+
+
+.tab-btn {
+
+  flex:
+    1;
+
+
+  padding:
+    8px 14px;
+
+
+  border:
+    none;
+
+
+  background:
+    none;
+
+
+  color:
+    var(--text-secondary);
+
+
+  font-family:
+    "Inter",
+    sans-serif;
+
+
+  font-size:
+    0.85rem;
+
+
+  font-weight:
+    500;
+
+
+  cursor:
+    pointer;
+
+
+  border-radius:
+    6px;
+
+
+  transition:
+    var(--transition);
+
+}
+
+
+.tab-btn:hover {
+
+  color:
+    var(--text-primary);
+
+}
+
+
+.tab-btn.active {
+
+  background:
+    var(--bg-card);
+
+
+  color:
+    var(--primary);
+
+
+  box-shadow:
+    var(--shadow-sm);
+
+
+  font-weight:
+    600;
+
+}
+
+
+.tab-content {
+
+  display:
+    none;
+
+}
+
+
+.tab-content.active {
+
+  display:
+    block;
+
+}
+
+
+/* ============================================
+   31. COUNTDOWN CARD
+   ============================================ */
+
+.countdown-card {
+
+  background:
+    var(--primary);
+
+
+  border-radius:
+    var(--radius);
+
+
+  padding:
+    20px;
+
+
+  color:
+    #FFFFFF;
+
+
+  text-align:
+    center;
+
+
+  box-shadow:
+    0 5px 14px rgba(91,95,239,0.16);
+
+}
+
+
+.countdown-number {
+
+  font-family:
+    "Outfit",
+    sans-serif;
+
+
+  font-size:
+    2.4rem;
+
+
+  font-weight:
+    700;
+
+}
+
+
+.countdown-label {
+
+  font-size:
+    0.76rem;
+
+
+  opacity:
+    0.85;
+
+
+  text-transform:
+    uppercase;
+
+
+  letter-spacing:
+    0.05em;
+
+}
+
+
+/* ============================================
+   32. SUBJECT COLORS
+   ============================================ */
+
+.subj-color-1 {
+
+  --sc:
+    #5B5FEF;
+
+}
+
+
+.subj-color-2 {
+
+  --sc:
+    #0EA5A4;
+
+}
+
+
+.subj-color-3 {
+
+  --sc:
+    #E85D75;
+
+}
+
+
+.subj-color-4 {
+
+  --sc:
+    #D97706;
+
+}
+
+
+.subj-color-5 {
+
+  --sc:
+    #16A34A;
+
+}
+
+
+.subj-color-6 {
+
+  --sc:
+    #DB2777;
+
+}
+
+
+.subj-color-7 {
+
+  --sc:
+    #7C3AED;
+
+}
+
+
+.subj-color-8 {
+
+  --sc:
+    #2563EB;
+
+}
+
+
+/* ============================================
+   33. TIMELINE
+   ============================================ */
+
+.timeline {
+
+  display:
+    flex;
+
+
+  flex-direction:
+    column;
+
+
+  gap:
+    0;
+
+}
+
+
+.timeline-item {
+
+  display:
+    grid;
+
+
+  grid-template-columns:
+    80px 20px 1fr;
+
+
+  gap:
+    0 12px;
+
+
+  align-items:
+    start;
+
+
+  padding-bottom:
+    20px;
+
+}
+
+
+.timeline-time {
+
+  font-size:
+    0.78rem;
+
+
+  font-weight:
+    600;
+
+
+  color:
+    var(--text-muted);
+
+
+  text-align:
+    right;
+
+
+  padding-top:
+    3px;
+
+}
+
+
+.timeline-dot {
+
+  display:
+    flex;
+
+
+  flex-direction:
+    column;
+
+
+  align-items:
+    center;
+
+
+  gap:
+    0;
+
+}
+
+
+.dot {
+
+  width:
+    13px;
+
+
+  height:
+    13px;
+
+
+  border-radius:
+    50%;
+
+
+  background:
+    var(--primary);
+
+
+  flex-shrink:
+    0;
+
+
+  box-shadow:
+    0 0 0 3px rgba(91,95,239,0.12);
+
+}
+
+
+.dot.current {
+
+  background:
+    var(--secondary);
+
+
+  box-shadow:
+    0 0 0 4px rgba(34,184,181,0.12);
+
+
+  animation:
+    pulse 1.5s infinite;
+
+}
+
+
+.dot.rest {
+
+  background:
+    var(--warning);
+
+}
+
+
+.dot.gym {
+
+  background:
+    var(--success);
+
+}
+
+
+.dot.sleep {
+
+  background:
+    var(--text-muted);
+
+}
+
+
+.timeline-line {
+
+  flex:
+    1;
+
+
+  width:
+    2px;
+
+
+  background:
+    var(--border-light);
+
+
+  margin-top:
+    4px;
+
+}
+
+
+.timeline-content {
+
+  background:
+    var(--bg-card);
+
+
+  border:
+    1px solid var(--border-light);
+
+
+  border-radius:
+    var(--radius-sm);
+
+
+  padding:
+    12px 14px;
+
+
+  margin-bottom:
+    0;
+
+}
+
+
+.timeline-content:hover {
+
+  border-color:
+    var(--border);
+
+
+  box-shadow:
+    var(--shadow-sm);
+
+}
+
+
+.timeline-content h4 {
+
+  font-size:
+    0.9rem;
+
+
+  font-weight:
+    600;
+
+
+  color:
+    var(--text-primary);
+
+}
+
+
+.timeline-content p {
+
+  font-size:
+    0.78rem;
+
+
+  color:
+    var(--text-muted);
+
+
+  margin-top:
+    2px;
+
+}
+
+
+/* ============================================
+   34. ANIMATIONS
+   ============================================ */
+
+@keyframes fadeIn {
+
+  from {
+
+    opacity:
+      0;
+
+  }
+
+  to {
+
+    opacity:
+      1;
+
+  }
+
+}
+
+
+@keyframes slideUp {
+
+  from {
+
+    opacity:
+      0;
+
+
+    transform:
+      translateY(12px);
+
+  }
+
+  to {
+
+    opacity:
+      1;
+
+
+    transform:
+      translateY(0);
+
+  }
+
+}
+
+
+@keyframes pulse {
+
+  0%,
+  100% {
+
+    opacity:
+      1;
+
+  }
+
+  50% {
+
+    opacity:
+      0.55;
+
+  }
+
+}
+
+
+@keyframes spin {
+
+  from {
+
+    transform:
+      rotate(0deg);
+
+  }
+
+  to {
+
+    transform:
+      rotate(360deg);
+
+  }
+
+}
+
+
+@keyframes shimmer {
+
+  from {
+
+    background-position:
+      -200% center;
+
+  }
+
+  to {
+
+    background-position:
+      200% center;
+
+  }
+
+}
+
+
+.fade-in {
+
+  animation:
+    fadeIn 0.3s ease;
+
+}
+
+
+.slide-up {
+
+  animation:
+    slideUp 0.3s ease;
+
+}
+
+
+/* ============================================
+   35. RESPONSIVE — TABLET
+   ============================================ */
+
+@media (max-width: 900px) {
+
+  .sidebar {
+
+    transform:
+      translateX(-100%);
+
+  }
+
+
+  .sidebar.open {
+
+    transform:
+      translateX(0);
+
+
+    box-shadow:
+      10px 0 30px rgba(15,23,42,0.20);
+
+  }
+
+
+  .sidebar-close {
+
+    display:
+      block;
+
+  }
+
+
+  .main-content {
+
+    margin-left:
+      0;
+
+  }
+
+
+  .menu-btn {
+
+    display:
+      flex;
+
+  }
+
+
+  .form-row {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .grid-4 {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+
+  }
+
+
+  .grid-3 {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+
+  }
+
+
+  .page-body {
+
+    padding:
+      18px;
+
+  }
+
+
+  .page-hero {
+
+    padding:
+      22px 18px 18px;
+
+  }
+
+
+}
+
+
+/* ============================================
+   36. RESPONSIVE — MOBILE
+   ============================================ */
+
+@media (max-width: 600px) {
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .form-grid-3 {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .topbar {
+
+    padding:
+      0 16px;
+
+  }
+
+
+  .topbar-title {
+
+    font-size:
+      1rem;
+
+  }
+
+
+  .notif-panel {
+
+    position:
+      fixed;
+
+
+    top:
+      var(--topbar-height);
+
+
+    left:
+      12px;
+
+
+    right:
+      12px;
+
+
+    width:
+      auto;
+
+  }
+
+
+  #toast-container {
+
+    bottom:
+      16px;
+
+
+    right:
+      16px;
+
+
+    left:
+      16px;
+
+  }
+
+
+  .toast {
+
+    min-width:
+      unset;
+
+
+    max-width:
+      none;
+
+  }
+
+
+  .page-body {
+
+    padding:
+      16px;
+
+  }
+
+
+  .page-hero {
+
+    padding:
+      20px 16px 16px;
+
+  }
+
+
+  .page-hero h1 {
+
+    font-size:
+      1.4rem;
+
+  }
+
+
+  .timeline-item {
+
+    grid-template-columns:
+      60px 16px 1fr;
+
+
+    gap:
+      0 8px;
+
+  }
+
+
+  .timeline-time {
+
+    font-size:
+      0.7rem;
+
+  }
+
+}

@@ -1,0 +1,13 @@
+/* Student campus pages: attendance cards, progress bars, dashboard snapshot */
+.overall { display: flex; align-items: center; gap: 18px; padding: 18px; margin-bottom: 12px; }
+.overall .big { font-size: 2.6rem; }
+.att-card { padding: 14px 16px; margin-bottom: 10px; }
+.att-head { display: flex; align-items: baseline; gap: 10px; }
+.att-head .pct { margin-left: auto; font-weight: 800; font-size: 1.2rem; }
+.bar { position: relative; height: 10px; background: var(--bg-card2); border-radius: 6px; margin: 8px 0; }
+.bar-fill { height: 100%; border-radius: 6px; }
+.bar-fill.success { background: var(--success); } .bar-fill.warning { background: var(--warning); } .bar-fill.danger { background: var(--danger); }
+.bar-mark { position: absolute; top: -3px; width: 2px; height: 16px; background: var(--text-primary); opacity: .6; }
+.hist-row { display: flex; gap: 14px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border-light); font-size: .88rem; }
+.hist-row span:nth-child(2) { flex: 1; }
+.campus-snap { margin-bottom: 16px; } .campus-snap .portal-cards { margin-top: 0; }

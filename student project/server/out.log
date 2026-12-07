@@ -1,0 +1,740 @@
+INFO:     127.0.0.1:52776 - "GET /api/timetable/now?day=0&time=21:06 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61581 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61822 - "GET /api/dashboard/student HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61583 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55961 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56081 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56081 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56081 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56081 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56081 - "GET /css/base/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /css/base/splash.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /css/base/components.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /css/auth/auth.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /css/shared/layout.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /css/shared/campus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /css/auth/portal.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /css/shared/profile.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /css/student/dashboard.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /css/student/campus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /css/teacher/tools.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /css/base/preskool.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /css/teacher/shell.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /css/shared/widgets.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /css/shared/dashboards.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /css/shared/chat.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /css/shared/chat-lib.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /css/shared/chat-plus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /css/shared/meetings.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /css/shared/college.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /css/base/theme.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/auth/otp-login.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/core/api.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/shared/ui.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/core/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/core/theme.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/core/loader.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/shared/timetable-editor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/shared/avatar.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/shared/charts.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/shared/files.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/shared/audience.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/shared/notifications.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/shared/teacher-directory.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/shared/widgets.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/shared/todo-page.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/shared/quicknav.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/shared/nav.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/shared/datatable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/shared/meetings.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/shared/events-page.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/vendor/livekit-client.umd.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/shared/chat-ui.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/shared/chat.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/shared/chat-modals.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/auth/signup-classes.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/shared/meeting-chat.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/shared/meeting-tools.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/shared/college-sync.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/shared/college-syllabus.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/shared/meeting-room.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/student/pages/syllabus.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/student/pages/schedule.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/student/pages/timetable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/student/pages/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/student/pages/exams.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/shared/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/student/pages/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/student/pages/notes.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/student/pages/events.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/student/pages/todo.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/student/pages/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/student/pages/gym.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/student/pages/progress.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/student/pages/group.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/student/pages/teachers.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/student/campus/timetable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/student/campus/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/student/pages/expense.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/student/campus/index.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/student/campus/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/student/campus/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/student/campus/announcements.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/student/campus/academics.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56971 - "GET /js/student/campus/leaves.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/student/campus/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/auth/portal.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/teacher/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/teacher/shell.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/teacher/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /js/student/campus/pages.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /js/teacher/academics.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /js/teacher/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /js/teacher/people.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /js/teacher/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /js/teacher/announcements.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61171 - "GET /views/auth/otp-login.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56971 - "GET /views/auth/profile-setup.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56081 - "GET /views/auth/portal-login.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61052 - "GET /views/student/app.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57666 - "GET /views/teacher/teacher.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /views/common/overlays.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63593 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63593 - "GET /api/timetable/now?day=0&time=21:07 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61052 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56971 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56081 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57666 - "GET /api/dashboard/student HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60625 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55089 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49874 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53202 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55592 - "PUT /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51739 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55592 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62039 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51739 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57146 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51041 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65218 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65218 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65218 - "GET /api/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/timetable/now?day=0&time=21:08 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/college/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65319 - "GET /api/exams/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49486 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49486 - "GET /api/announcements/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49486 - "GET /api/events/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57356 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56397 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49720 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53371 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53626 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53371 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58651 - "GET /api/todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58651 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58651 - "GET /api/timetable/now?day=0&time=21:09 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49582 - "GET /api/dashboard/student HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63313 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57424 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57424 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55594 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57424 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57424 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60047 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60047 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60047 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56282 - "GET /api/college/classes/all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57613 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "GET /css/base/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /css/base/splash.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /css/base/components.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /css/auth/auth.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /css/auth/portal.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /css/shared/campus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /css/shared/layout.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /css/shared/profile.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /css/student/campus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /css/student/dashboard.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /css/teacher/shell.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /css/teacher/tools.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /css/shared/dashboards.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /css/shared/widgets.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /css/base/preskool.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /css/shared/chat.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /css/shared/chat-plus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /css/shared/meetings.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /css/shared/chat-lib.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /css/shared/college.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /css/base/theme.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/core/loader.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/core/api.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/core/theme.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/auth/otp-login.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/core/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/shared/notifications.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/shared/audience.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/shared/files.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/shared/ui.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/shared/quicknav.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/shared/widgets.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/shared/datatable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/shared/avatar.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/shared/charts.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/shared/timetable-editor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/shared/nav.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/shared/teacher-directory.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/shared/events-page.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/shared/chat.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/shared/chat-ui.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/shared/todo-page.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/auth/signup-classes.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/vendor/livekit-client.umd.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/shared/college-syllabus.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/shared/meetings.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/shared/college-sync.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/shared/chat-modals.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/shared/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/shared/meeting-chat.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/student/pages/timetable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/shared/meeting-room.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/shared/meeting-tools.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/student/pages/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/student/pages/schedule.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/student/pages/syllabus.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/student/pages/exams.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/student/pages/notes.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/student/pages/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/student/pages/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/student/pages/teachers.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/student/pages/progress.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/student/pages/events.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/student/pages/gym.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/student/pages/todo.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/student/pages/expense.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/student/campus/announcements.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/student/campus/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/student/campus/index.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/student/pages/group.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/student/campus/timetable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/student/campus/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/student/campus/academics.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/student/campus/pages.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/student/campus/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/auth/portal.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/student/campus/leaves.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/student/campus/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/teacher/shell.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/teacher/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /js/teacher/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /js/teacher/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /js/teacher/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /js/teacher/announcements.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /js/teacher/people.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /js/teacher/academics.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53335 - "GET /views/teacher/teacher.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60609 - "GET /views/auth/profile-setup.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60457 - "GET /views/auth/otp-login.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53487 - "GET /views/student/app.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57587 - "GET /views/auth/portal-login.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /views/common/overlays.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62682 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50344 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:49580 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:49580 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65453 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65453 - "GET /api/college/classes/all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57174 - "POST /api/auth/register/student HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:52135 - "POST /api/auth/register/student HTTP/1.1" 201 Created
+INFO:     127.0.0.1:52135 - "POST /api/college/me/sync HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63507 - "GET /api/timetable/now?day=1&time=13:08 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53642 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54509 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62687 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52135 - "GET /api/dashboard/student HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62687 - "GET /api/timetable/now?day=1&time=13:08 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52135 - "GET /api/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52135 - "GET /api/college/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56151 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60005 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60005 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60005 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60005 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60005 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60005 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60005 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60005 - "GET /api/timetable/now?day=1&time=13:09 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/college/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58748 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58748 - "GET /api/timetable/now?day=1&time=13:09 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/college/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58748 - "GET /api/timetable/now?day=1&time=13:09 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58748 - "GET /api/college/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58748 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58748 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58748 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50662 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50662 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62081 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/dashboard/student HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60581 - "GET /api/timetable/now?day=1&time=13:09 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60581 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/chat/prefs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/meetings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59959 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60581 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57023 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60581 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57023 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57023 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59959 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60581 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57023 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57023 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "PUT /api/college/syllabus/link/%28FY%29 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51449 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55582 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52546 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63383 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61808 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64156 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49804 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49804 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49804 - "PUT /api/college/syllabus/hide/%28FY%29 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49804 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49804 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49804 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49804 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62011 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62074 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54095 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54095 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49804 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54095 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62074 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62011 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62074 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62011 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62011 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50454 - "DELETE /api/college/syllabus/mine/%28FY%29 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:50454 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50454 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50454 - "PUT /api/college/syllabus/link/%28FY%29 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50454 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50454 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50454 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53856 - "PUT /api/college/syllabus/hide/%28FY%29 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53856 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53856 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53856 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63862 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61597 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61597 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "PUT /api/college/syllabus/hide/%28FY%29 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "PUT /api/college/syllabus/hide/%28FY%29 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "PUT /api/college/syllabus/hide/%28FY%29 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57117 - "PUT /api/college/syllabus/hide/PPS HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57117 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57117 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63812 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63682 - "PUT /api/college/syllabus/link/BSCS101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63682 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63682 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63682 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49712 - "GET /api/college/teachers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /api/attendance/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52527 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52527 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58347 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58347 - "GET /api/timetable/now?day=1&time=13:11 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51155 - "GET /api/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51155 - "GET /api/college/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51155 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51155 - "GET /api/exams/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54794 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55363 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50125 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51999 - "GET /api/todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51999 - "GET /api/exams/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51999 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51046 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53026 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53026 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53026 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61244 - "GET /api/lessonplans/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53026 - "GET /api/college/syllabus HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53026 - "GET /api/college/syllabus/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53026 - "GET /api/timetable/now?day=1&time=13:12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61244 - "GET /api/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61244 - "GET /api/college/timetable HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61244 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /api/exams/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /api/announcements/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64545 - "GET /api/todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55444 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52472 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51957 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49627 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56914 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50975 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55909 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55909 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50215 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50215 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50215 - "GET /css/base/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /css/base/splash.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /css/base/components.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /css/auth/portal.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /css/shared/campus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /css/auth/auth.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /css/shared/layout.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /css/student/dashboard.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /css/shared/profile.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /css/student/campus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /css/teacher/tools.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /css/teacher/shell.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /css/base/preskool.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /css/shared/widgets.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /css/shared/dashboards.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /css/shared/chat.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /css/shared/chat-plus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /css/shared/chat-lib.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /css/shared/meetings.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /css/base/theme.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/core/loader.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/core/theme.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/core/api.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /css/shared/college.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/core/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/shared/audience.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/shared/ui.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/shared/files.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/auth/otp-login.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/shared/notifications.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/shared/timetable-editor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/shared/avatar.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/shared/quicknav.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/shared/charts.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/shared/widgets.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/shared/datatable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/shared/nav.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/shared/teacher-directory.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/shared/todo-page.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/shared/chat.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/shared/chat-modals.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/shared/chat-ui.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/shared/events-page.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/shared/meetings.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/shared/college-sync.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/vendor/livekit-client.umd.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/auth/signup-classes.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/shared/meeting-room.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/shared/meeting-tools.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/shared/meeting-chat.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/shared/college-syllabus.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/shared/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/student/pages/timetable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/student/pages/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/student/pages/exams.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/student/pages/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/student/pages/syllabus.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/student/pages/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/student/pages/notes.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/student/pages/schedule.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/student/pages/todo.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/student/pages/gym.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/student/pages/events.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/student/pages/progress.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/student/pages/teachers.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/student/pages/group.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/student/pages/expense.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/student/campus/index.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/student/campus/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/student/campus/announcements.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/student/campus/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/student/campus/timetable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/student/campus/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/student/campus/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/student/campus/academics.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/student/campus/pages.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/teacher/shell.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/student/campus/leaves.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/auth/portal.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/teacher/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /js/teacher/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /js/teacher/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /js/teacher/academics.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /js/teacher/announcements.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /js/teacher/people.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /js/teacher/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59193 - "GET /views/auth/portal-login.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62284 - "GET /views/student/app.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55479 - "GET /views/teacher/teacher.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51098 - "GET /views/auth/otp-login.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64774 - "GET /views/auth/profile-setup.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /views/common/overlays.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50215 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62284 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51098 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50215 - "GET /api/timetable/now?day=1&time=13:14 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55479 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64774 - "GET /api/dashboard/student HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53070 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53425 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61092 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60656 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60656 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60656 - "GET /css/base/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /css/base/splash.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /css/auth/auth.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /css/auth/portal.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /css/base/components.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /css/shared/layout.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /css/shared/profile.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /css/student/campus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /css/student/dashboard.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /css/shared/campus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /css/teacher/shell.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /css/teacher/tools.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /css/shared/widgets.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /css/shared/dashboards.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /css/shared/chat-lib.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /css/shared/chat-plus.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /css/base/preskool.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /css/shared/chat.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /css/shared/college.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /css/base/theme.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /css/shared/meetings.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/core/api.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/core/theme.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/core/loader.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/shared/audience.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /js/shared/ui.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/core/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/auth/otp-login.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/shared/files.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/shared/timetable-editor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/shared/quicknav.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/shared/datatable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/shared/notifications.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/shared/avatar.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /js/shared/charts.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/shared/widgets.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/shared/teacher-directory.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/shared/nav.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57370 - "GET /js/shared/chat.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/shared/chat-ui.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/shared/todo-page.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/shared/events-page.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/shared/meetings.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/shared/chat-modals.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /js/vendor/livekit-client.umd.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/shared/college-sync.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/shared/college-syllabus.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/auth/signup-classes.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/shared/meeting-room.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/shared/meeting-chat.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /js/shared/meeting-tools.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/shared/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/student/pages/schedule.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/student/pages/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/student/pages/timetable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/student/pages/todo.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/student/pages/syllabus.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/student/pages/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/student/pages/notes.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/student/pages/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /js/student/pages/exams.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /js/student/pages/group.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/student/pages/progress.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/student/pages/gym.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/student/pages/expense.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/student/pages/events.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/student/pages/teachers.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/student/campus/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/student/campus/announcements.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /js/student/campus/index.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/student/campus/timetable.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/student/campus/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/student/campus/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/student/campus/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/student/campus/academics.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/student/campus/pages.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/teacher/shell.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /js/student/campus/leaves.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/auth/portal.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/teacher/dashboard.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /js/teacher/profile.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /js/teacher/assignments.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /js/teacher/attendance.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /js/teacher/people.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /js/teacher/announcements.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /views/student/app.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57370 - "GET /views/auth/otp-login.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50423 - "GET /views/auth/portal-login.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65126 - "GET /views/auth/profile-setup.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55636 - "GET /views/teacher/teacher.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60656 - "GET /js/teacher/academics.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57370 - "GET /views/common/overlays.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58690 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55636 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65126 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58690 - "GET /api/timetable/now?day=1&time=13:15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60656 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57370 - "GET /api/dashboard/student HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58961 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51905 - "GET /api/assignments/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51905 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51905 - "GET /api/exams/mine HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51905 - "GET /api/attendance/me?target=90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53975 - "GET /api/todos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53975 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54611 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54611 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64043 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54291 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65386 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56743 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59509 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56013 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52090 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52090 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52090 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62245 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64604 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52748 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53138 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59010 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55491 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56569 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52623 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51488 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56868 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61687 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63961 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58566 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56340 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57353 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54443 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62753 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64971 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64971 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51994 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62732 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62599 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52301 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56780 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54156 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50292 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62311 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51469 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53855 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64096 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64466 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54485 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58578 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54565 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49378 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54703 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58274 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61381 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56889 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54171 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50602 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60579 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50703 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60741 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62966 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63987 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50256 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54565 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51483 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57403 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51361 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63303 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65152 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64993 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54033 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54510 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60482 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49348 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50677 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57947 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53178 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59745 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58975 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63405 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62372 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52917 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59483 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57618 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49162 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50872 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65422 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55998 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56767 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59747 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59258 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54780 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53742 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55506 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63671 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60881 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53449 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58751 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65244 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49393 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59739 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50128 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55953 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64875 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58423 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56792 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49455 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51304 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54714 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52560 - "GET /api/chat/unread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61234 - "GET /api/notifications HTTP/1.1" 200 OK

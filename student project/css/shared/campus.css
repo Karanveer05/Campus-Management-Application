@@ -1,0 +1,37 @@
+/* Shared by teacher + student: chips, rows, skeletons, forms, notifications */
+.chip { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: .74rem; font-weight: 600; background: var(--bg-card2); color: var(--text-secondary); border: 1px solid var(--border-light); }
+.chip-success { color: var(--success); border-color: currentColor; background: transparent; }
+.chip-danger { color: var(--danger); border-color: currentColor; background: transparent; }
+.chip-warning { color: var(--warning); border-color: currentColor; background: transparent; }
+.chip-info { color: var(--info); border-color: currentColor; background: transparent; }
+.chip-primary { color: var(--primary); border-color: currentColor; background: transparent; }
+.text-danger { color: var(--danger); } .text-success { color: var(--success); } .text-warning { color: var(--warning); }
+.big { font-size: 2rem; font-weight: 800; line-height: 1.2; }
+.clickable { cursor: pointer; } .clickable:hover { border-color: var(--primary); }
+.prewrap { white-space: pre-wrap; }
+.section-title { margin: 22px 0 10px; font-size: 1.05rem; }
+.portal-field textarea { padding: 10px 12px; border: 1px solid var(--border-light); border-radius: 10px; font: inherit; width: 100%; box-sizing: border-box; resize: vertical; background: var(--bg-card); color: var(--text-primary); }
+.portal-field input, .portal-field select { background: var(--bg-card); color: var(--text-primary); }
+.toolbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+.num { width: 76px; padding: 6px 8px; border: 1px solid var(--border-light); border-radius: 8px; background: var(--bg-card); color: var(--text-primary); }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+.portal-cards.two { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 0; margin-bottom: 12px; }
+.tt-day { padding: 14px 16px; margin-bottom: 12px; } .tt-day h4 { margin-bottom: 8px; }
+.tt-row { display: flex; align-items: center; gap: 12px; padding: 12px 14px; margin-bottom: 8px; }
+.tt-time { min-width: 130px; font-size: .82rem; font-weight: 600; color: var(--text-secondary); }
+.tt-main { flex: 1; min-width: 0; }
+.tt-now { font-size: .95rem; }
+.sub-body { margin-top: 8px; padding: 10px 12px; }
+#modal-box { max-height: 88vh; overflow-y: auto; }
+.notif-row { display: flex; gap: 10px; padding: 10px; border-radius: 10px; }
+.notif-row.unread { background: var(--bg-card2); }
+.skeleton { height: 54px; border-radius: 12px; margin-bottom: 10px; background: linear-gradient(90deg, var(--bg-card2), var(--border-light), var(--bg-card2)); background-size: 200% 100%; animation: sk 1.2s infinite; }
+.skeleton.short { width: 60%; }
+@keyframes sk { to { background-position: -200% 0; } }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+@media (max-width: 640px) { .tt-row { flex-wrap: wrap; } .tt-time { min-width: 100%; } .teacher-tabs, .portal-main { padding-left: 14px; padding-right: 14px; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } * { scroll-behavior: auto !important; } }
+.toolbar label { display: flex; align-items: center; gap: 8px; }
+
+.notif-row.go, .notif-item.go { cursor: pointer; } .notif-row.go:hover, .notif-row.go:focus-visible { background: var(--bg-card2); outline: none; box-shadow: inset 3px 0 0 var(--primary); }
+.notif-item.unread { background: var(--bg-card2); }

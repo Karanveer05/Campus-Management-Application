@@ -1,0 +1,5 @@
+/* Card grids + muted text, used by both panels */
+.portal-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-top: 20px; }
+.portal-card { padding: 18px; }
+.portal-card-soon { opacity: .65; }
+.muted { color: var(--text-muted); font-size: .85rem; }

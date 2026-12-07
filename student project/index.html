@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#3D5EE1" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Campus" />
+  <link rel="manifest" href="/pwa/manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="/pwa/favicon.png" />
+  <link rel="apple-touch-icon" href="/pwa/apple-touch-icon.png" />
+  <title>Campus</title>
+  <meta name="description"
+    content="Campus - classes, assignments, attendance and your complete college life in one app." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/base/styles.css" />
+  <link rel="stylesheet" href="css/base/splash.css" />
+  <link rel="stylesheet" href="css/base/components.css" />
+  <link rel="stylesheet" href="css/auth/auth.css" />
+  <link rel="stylesheet" href="css/auth/portal.css" />
+  <link rel="stylesheet" href="css/shared/layout.css" />
+  <link rel="stylesheet" href="css/shared/campus.css" />
+  <link rel="stylesheet" href="css/shared/profile.css" />
+  <link rel="stylesheet" href="css/student/dashboard.css" />
+  <link rel="stylesheet" href="css/student/campus.css" />
+  <link rel="stylesheet" href="css/teacher/shell.css" />
+  <link rel="stylesheet" href="css/teacher/tools.css" />
+  <link rel="stylesheet" href="css/base/preskool.css" />
+  <link rel="stylesheet" href="css/shared/widgets.css" />
+  <link rel="stylesheet" href="css/shared/dashboards.css" />
+  <link rel="stylesheet" href="css/shared/chat.css" />
+  <link rel="stylesheet" href="css/shared/chat-plus.css" />
+  <link rel="stylesheet" href="css/shared/chat-lib.css" />
+  <link rel="stylesheet" href="css/shared/meetings.css" />
+  <link rel="stylesheet" href="css/shared/college.css" />
+  <link rel="stylesheet" href="css/shared/selfstudy.css" />
+  <link rel="stylesheet" href="css/student/fitness.css" />
+  <link rel="stylesheet" href="css/student/expenses.css" />
+  <link rel="stylesheet" href="css/shared/forms.css" />
+  <link rel="stylesheet" href="css/owner/owner.css" />
+  <link rel="stylesheet" href="css/teacher/hod.css" />
+  <link rel="stylesheet" href="css/shared/college-ai.css" />
+  <link rel="stylesheet" href="css/base/theme.css" />
+  <link rel="stylesheet" href="css/base/polish.css" />
+  <script src="js/core/theme.js"></script>
+</head>
+
+<body>
+
+
+  <!-- ===== SPLASH SCREEN ===== -->
+  <div id="splash-screen" class="splash-screen active">
+    <div class="splash-bg"></div>
+    <div class="splash-particles" id="splash-particles"></div>
+    <div class="splash-content">
+      <div class="splash-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="38" stroke="url(#grad1)" stroke-width="3" />
+            <path d="M20 52L40 28L60 52" stroke="white" stroke-width="3" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M28 52L40 36L52 52" stroke="rgba(255,255,255,0.6)" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <circle cx="40" cy="22" r="4" fill="white" />
+            <defs>
+              <linearGradient id="grad1" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6C63FF" />
+                <stop offset="1" stop-color="#3ECFCF" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-ring logo-ring-1"></div>
+        <div class="logo-ring logo-ring-2"></div>
+      </div>
+      <h1 class="splash-title">Campus</h1>
+      <p class="splash-tagline"> Your classes, deadlines and goals in one place.</p>
+      <div class="splash-loader">
+        <div class="loader-bar">
+          <div class="loader-fill" id="loader-fill"></div>
+        </div>
+        <p class="loader-text" id="loader-text">Initializing...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panels are loaded from views/ by js/core/loader.js -->
+  <div id="views"></div>
+
+  <script src="js/core/api.js"></script>
+  <script src="js/core/reauth.js"></script>
+  <script src="js/core/loader.js"></script>
+  <script src="js/core/app.js"></script>
+  <script src="js/core/ux.js"></script>
+  <script src="js/auth/otp-login.js"></script>
+  <script src="js/shared/ui.js"></script>
+  <script src="js/shared/files.js"></script>
+  <script src="js/shared/audience.js"></script>
+  <script src="js/shared/timetable-editor.js"></script>
+  <script src="js/shared/notifications.js"></script>
+  <script src="js/shared/charts.js"></script>
+  <script src="js/shared/avatar.js"></script>
+  <script src="js/shared/widgets.js"></script>
+  <script src="js/shared/datatable.js"></script>
+  <script src="js/shared/quicknav.js"></script>
+  <script src="js/shared/college-ai.js"></script>
+  <script src="js/shared/nav.js"></script>
+  <script src="js/shared/teacher-directory.js"></script>
+  <script src="js/shared/todo-page.js"></script>
+  <script src="js/shared/events-page.js"></script>
+  <script src="js/shared/chat.js"></script>
+  <script src="js/shared/chat-ui.js"></script>
+  <script src="js/shared/chat-modals.js"></script>
+  <script src="js/vendor/livekit-client.umd.js"></script>
+  <script src="js/shared/meetings.js"></script>
+  <script src="js/shared/college-sync.js"></script>
+  <script src="js/shared/college-syllabus.js"></script>
+  <script src="js/auth/signup-classes.js"></script>
+  <script src="js/shared/meeting-room.js"></script>
+  <script src="js/shared/meeting-chat.js"></script>
+  <script src="js/shared/meeting-tools.js"></script>
+  <script src="js/shared/profile.js"></script>
+  <script src="js/student/pages/dashboard.js"></script>
+  <script src="js/student/pages/timetable.js"></script>
+  <script src="js/student/pages/schedule.js"></script>
+  <script src="js/student/pages/syllabus.js"></script>
+  <script src="js/student/pages/exams.js"></script>
+  <script src="js/student/pages/attendance.js"></script>
+  <script src="js/student/pages/assignments.js"></script>
+  <script src="js/student/pages/notes.js"></script>
+  <script src="js/student/pages/todo.js"></script>
+  <script src="js/student/pages/gym.js"></script>
+  <script src="js/student/pages/events.js"></script>
+  <script src="js/student/pages/progress.js"></script>
+  <script src="js/student/pages/expense.js"></script>
+  <script src="js/student/pages/teachers.js"></script>
+  <script src="js/student/pages/group.js"></script>
+  <script src="js/student/campus/index.js"></script>
+  <script src="js/student/campus/timetable.js"></script>
+  <script src="js/student/campus/assignments.js"></script>
+  <script src="js/student/campus/attendance.js"></script>
+  <script src="js/student/campus/announcements.js"></script>
+  <script src="js/student/campus/dashboard.js"></script>
+  <script src="js/student/campus/profile.js"></script>
+  <script src="js/student/campus/academics.js"></script>
+  <script src="js/student/campus/selfstudy.js"></script>
+  <script src="js/student/campus/fitness.js"></script>
+  <script src="js/student/campus/expenses.js"></script>
+  <script src="js/student/campus/forms.js"></script>
+  <script src="js/student/campus/notesfiles.js"></script>
+  <script src="js/student/campus/leaves.js"></script>
+  <script src="js/student/campus/progress.js"></script>
+  <script src="js/student/campus/pages.js"></script>
+  <script src="js/auth/portal.js"></script>
+  <script src="js/owner/shell.js"></script>
+  <script src="js/owner/dashboard.js"></script>
+  <script src="js/owner/staff.js"></script>
+  <script src="js/owner/import.js"></script>
+  <script src="js/owner/notices.js"></script>
+  <script src="js/owner/records.js"></script>
+  <script src="js/owner/system.js"></script>
+  <script src="js/teacher/shell.js"></script>
+  <script src="js/teacher/dashboard.js"></script>
+  <script src="js/teacher/assignments.js"></script>
+  <script src="js/teacher/forms.js"></script>
+  <script src="js/teacher/attendance.js"></script>
+  <script src="js/teacher/announcements.js"></script>
+  <script src="js/teacher/profile.js"></script>
+  <script src="js/teacher/people.js"></script>
+  <script src="js/teacher/academics.js"></script>
+  <script src="js/teacher/hod.js"></script>
+  <script src="js/shared/deptchange.js"></script>
+  <script src="js/shared/seen.js"></script>
+  <script src="js/shared/leavefiles.js"></script>
+  <script src="js/shared/formkinds.js"></script>
+  <script src="js/shared/rolewatch.js"></script>
+  <script src="js/shared/history.js"></script>
+  <script src="js/shared/pwa.js"></script>
+  <script src="js/teacher/mentor.js"></script>
+  <script src="js/teacher/studybooks.js"></script>
+  <script src="js/teacher/collegedocs.js"></script>
+</body>
+
+</html>

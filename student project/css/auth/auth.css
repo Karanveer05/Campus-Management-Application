@@ -1,0 +1,943 @@
+/* ============================================
+   SMART STUDENT LIFE PLANNER
+   AUTHENTICATION & PROFILE SCREENS
+   Professional Light Theme
+   ============================================ */
+
+
+/* ============================================
+   1. AUTH SCREEN
+   ============================================ */
+
+#auth-screen {
+  min-height: 100vh;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 32px 20px;
+
+  position: relative;
+
+  background: var(--bg);
+
+  overflow: hidden;
+}
+
+
+/* ============================================
+   2. AUTH BACKGROUND
+   ============================================ */
+
+.auth-bg {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at 20% 15%,
+      rgba(91, 95, 239, 0.08),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(34, 184, 181, 0.06),
+      transparent 28%
+    );
+
+  pointer-events: none;
+}
+
+
+/* ============================================
+   3. AUTH CARD
+   ============================================ */
+
+.auth-container {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+  max-width: 420px;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-light);
+
+  border-radius: 16px;
+
+  padding: 36px 32px;
+
+  box-shadow:
+    0 12px 35px rgba(16, 24, 40, 0.08);
+
+  animation:
+    authEntrance 0.4s ease;
+}
+
+
+/* ============================================
+   4. AUTH HEADER
+   ============================================ */
+
+.auth-header {
+  text-align: center;
+
+  margin-bottom: 28px;
+}
+
+
+.auth-logo-small {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 16px;
+}
+
+
+.auth-logo-small svg {
+  width: 48px;
+  height: 48px;
+}
+
+
+.auth-header h2 {
+  font-family: "Outfit", sans-serif;
+
+  font-size: 1.55rem;
+
+  font-weight: 700;
+
+  color: var(--text-primary);
+
+  line-height: 1.25;
+
+  margin-bottom: 7px;
+}
+
+
+.auth-header p {
+  color: var(--text-secondary);
+
+  font-size: 0.875rem;
+
+  line-height: 1.55;
+}
+
+
+/* ============================================
+   5. AUTH STEPS
+   ============================================ */
+
+.auth-step {
+  animation:
+    authStepIn 0.3s ease;
+}
+
+
+.auth-step.hidden {
+  display: none !important;
+}
+
+
+.auth-step.active {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+
+/* ============================================
+   6. MOBILE NUMBER FIELD
+   ============================================ */
+
+.phone-input {
+  display: flex;
+
+  align-items: center;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius-sm);
+
+  overflow: hidden;
+
+  transition: var(--transition);
+}
+
+
+.phone-input:hover {
+  border-color: #C6CBD5;
+}
+
+
+.phone-input:focus-within {
+  border-color: var(--primary);
+
+  box-shadow:
+    0 0 0 3px rgba(91, 95, 239, 0.10);
+}
+
+
+/* Country code */
+
+.country-code {
+  padding: 11px 13px;
+
+  font-size: 0.875rem;
+
+  font-weight: 600;
+
+  color: var(--text-primary);
+
+  border-right: 1px solid var(--border-light);
+
+  background: var(--bg);
+
+  white-space: nowrap;
+}
+
+
+/* Phone number input */
+
+.phone-input input {
+  border: none;
+
+  background: transparent;
+
+  border-radius: 0;
+
+  flex: 1;
+
+  padding: 11px 14px;
+
+  box-shadow: none;
+}
+
+
+.phone-input input:hover {
+  border: none;
+}
+
+
+.phone-input input:focus {
+  border: none;
+
+  box-shadow: none;
+}
+
+
+/* ============================================
+   7. AUTH NOTE
+   ============================================ */
+
+.auth-note {
+  font-size: 0.77rem;
+
+  color: var(--text-muted);
+
+  text-align: center;
+
+  line-height: 1.5;
+
+  margin-top: -2px;
+}
+
+
+/* ============================================
+   8. OTP INFORMATION BOX
+   ============================================ */
+
+.otp-sent-info {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 5px;
+
+  padding: 15px;
+
+  background:
+    rgba(91, 95, 239, 0.055);
+
+  border:
+    1px solid rgba(91, 95, 239, 0.12);
+
+  border-radius:
+    var(--radius-sm);
+
+  text-align:
+    center;
+}
+
+
+.otp-icon {
+  font-size: 1.6rem;
+
+  line-height: 1;
+}
+
+
+.otp-sent-info p {
+  font-size: 0.84rem;
+
+  color: var(--text-secondary);
+
+  line-height: 1.5;
+}
+
+
+.otp-sent-info strong {
+  color: var(--text-primary);
+
+  font-weight: 600;
+}
+
+
+/* ============================================
+   9. OTP INPUTS
+   ============================================ */
+
+.otp-inputs {
+  display: flex;
+
+  gap: 9px;
+
+  justify-content: center;
+
+  width: 100%;
+}
+
+
+/* Higher specificity so global input styles
+   do not force these boxes to width:100% */
+
+.otp-inputs .otp-box {
+  width: 48px;
+
+  height: 54px;
+
+  flex: 0 0 48px;
+
+  padding: 0;
+
+  text-align: center;
+
+  font-size: 1.2rem;
+
+  font-weight: 650;
+
+  color: var(--text-primary);
+
+  background: var(--bg-card);
+
+  border:
+    1px solid var(--border);
+
+  border-radius:
+    9px;
+
+  outline: none;
+
+  caret-color:
+    var(--primary);
+
+  transition:
+    var(--transition);
+}
+
+
+.otp-inputs .otp-box:hover {
+  border-color: #C6CBD5;
+}
+
+
+.otp-inputs .otp-box:focus {
+  border-color: var(--primary);
+
+  box-shadow:
+    0 0 0 3px rgba(91, 95, 239, 0.10);
+}
+
+
+.otp-inputs .otp-box.filled {
+  border-color:
+    rgba(34, 184, 181, 0.55);
+
+  background:
+    rgba(34, 184, 181, 0.045);
+}
+
+
+/* ============================================
+   10. OTP TIMER
+   ============================================ */
+
+.otp-timer {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 7px;
+
+  min-height: 22px;
+
+  font-size: 0.8rem;
+
+  color: var(--text-muted);
+}
+
+
+#timer-count {
+  color: var(--primary);
+
+  font-weight: 600;
+}
+
+
+#resend-btn {
+  font-size: 0.8rem;
+
+  font-weight: 600;
+}
+
+
+/* ============================================
+   11. PROFILE SCREEN
+   ============================================ */
+
+#profile-screen {
+  min-height: 100vh;
+
+  align-items: flex-start;
+  justify-content: center;
+
+  padding: 40px 20px;
+
+  position: relative;
+
+  background: var(--bg);
+
+  overflow-x: hidden;
+}
+
+
+/* ============================================
+   12. PROFILE BACKGROUND
+   ============================================ */
+
+.profile-bg {
+  position: fixed;
+
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(91, 95, 239, 0.07),
+      transparent 35%
+    );
+
+  pointer-events: none;
+}
+
+
+/* ============================================
+   13. PROFILE CONTAINER
+   ============================================ */
+
+.profile-container {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+
+  max-width: 640px;
+
+  background: var(--bg-card);
+
+  border:
+    1px solid var(--border-light);
+
+  border-radius:
+    16px;
+
+  padding:
+    34px 30px;
+
+  box-shadow:
+    0 12px 35px rgba(16, 24, 40, 0.08);
+
+  animation:
+    authEntrance 0.4s ease;
+}
+
+
+/* ============================================
+   14. PROFILE HEADER
+   ============================================ */
+
+.profile-header {
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+
+.profile-header h2 {
+  font-family:
+    "Outfit",
+    sans-serif;
+
+  font-size:
+    1.5rem;
+
+  font-weight:
+    700;
+
+  color:
+    var(--text-primary);
+
+  margin-bottom:
+    5px;
+}
+
+
+.profile-header p {
+  color:
+    var(--text-secondary);
+
+  font-size:
+    0.875rem;
+
+  line-height:
+    1.5;
+}
+
+
+/* ============================================
+   15. PROFILE AVATAR
+   ============================================ */
+
+.profile-avatar-upload {
+  position: relative;
+
+  display: inline-block;
+
+  margin-bottom: 15px;
+}
+
+
+/* Avatar */
+
+.avatar-circle {
+  width: 86px;
+
+  height: 86px;
+
+  border-radius: 50%;
+
+  background:
+    var(--primary);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  overflow: hidden;
+
+  border:
+    4px solid #FFFFFF;
+
+  box-shadow:
+    0 0 0 1px var(--border),
+    0 5px 16px rgba(16, 24, 40, 0.10);
+}
+
+
+.avatar-circle img {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+}
+
+
+/* ============================================
+   16. AVATAR UPLOAD BUTTON
+   ============================================ */
+
+.avatar-upload-btn {
+  position: absolute;
+
+  bottom: 1px;
+
+  right: 1px;
+
+  width: 29px;
+
+  height: 29px;
+
+  border-radius: 50%;
+
+  background:
+    var(--primary);
+
+  border:
+    3px solid #FFFFFF;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  cursor:
+    pointer;
+
+  color:
+    #FFFFFF;
+
+  transition:
+    var(--transition);
+
+  box-shadow:
+    0 3px 8px rgba(16, 24, 40, 0.15);
+}
+
+
+.avatar-upload-btn:hover {
+  background:
+    var(--primary-dark);
+
+  transform:
+    translateY(-1px);
+}
+
+
+.avatar-upload-btn:active {
+  transform:
+    translateY(0);
+}
+
+
+/* ============================================
+   17. PROFILE FORM
+   ============================================ */
+
+.profile-form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+
+/* Slightly more space between rows */
+
+.profile-form .form-row {
+  gap: 16px;
+}
+
+
+/* ============================================
+   18. REQUIRED FIELD VISUAL
+   ============================================ */
+
+.profile-form label,
+.auth-step label {
+  color: var(--text-secondary);
+}
+
+
+/* ============================================
+   19. BUTTON DISABLED STATE
+   ============================================ */
+
+#send-otp-btn:disabled,
+#verify-otp-btn:disabled,
+.profile-form .btn:disabled {
+  cursor: not-allowed;
+
+  opacity: 0.6;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+
+/* ============================================
+   20. ENTRANCE ANIMATIONS
+   ============================================ */
+
+@keyframes authEntrance {
+  from {
+    opacity: 0;
+
+    transform:
+      translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0);
+  }
+}
+
+
+@keyframes authStepIn {
+  from {
+    opacity: 0;
+
+    transform:
+      translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0);
+  }
+}
+
+
+/* ============================================
+   21. TABLET
+   ============================================ */
+
+@media (max-width: 768px) {
+
+  #auth-screen {
+    padding:
+      24px 18px;
+  }
+
+
+  .auth-container {
+    padding:
+      32px 26px;
+  }
+
+
+  #profile-screen {
+    padding:
+      28px 18px;
+  }
+
+
+  .profile-container {
+    padding:
+      30px 24px;
+  }
+
+}
+
+
+/* ============================================
+   22. MOBILE
+   ============================================ */
+
+@media (max-width: 480px) {
+
+  #auth-screen {
+    padding:
+      18px 14px;
+  }
+
+
+  .auth-container {
+    padding:
+      28px 20px;
+
+    border-radius:
+      14px;
+  }
+
+
+  .auth-header {
+    margin-bottom:
+      24px;
+  }
+
+
+  .auth-header h2 {
+    font-size:
+      1.4rem;
+  }
+
+
+  .auth-logo-small svg {
+    width:
+      44px;
+
+    height:
+      44px;
+  }
+
+
+  .country-code {
+    padding:
+      11px 10px;
+
+    font-size:
+      0.82rem;
+  }
+
+
+  /* OTP fits smaller mobile screens */
+
+  .otp-inputs {
+    gap:
+      6px;
+  }
+
+
+  .otp-inputs .otp-box {
+    width:
+      41px;
+
+    height:
+      50px;
+
+    flex-basis:
+      41px;
+
+    font-size:
+      1.1rem;
+  }
+
+
+  #profile-screen {
+    padding:
+      20px 14px;
+  }
+
+
+  .profile-container {
+    padding:
+      28px 20px;
+
+    border-radius:
+      14px;
+  }
+
+
+  .profile-header {
+    margin-bottom:
+      25px;
+  }
+
+
+  .profile-header h2 {
+    font-size:
+      1.4rem;
+  }
+
+
+  .avatar-circle {
+    width:
+      80px;
+
+    height:
+      80px;
+  }
+
+
+  .avatar-upload-btn {
+    width:
+      28px;
+
+    height:
+      28px;
+  }
+
+}
+
+
+/* ============================================
+   23. VERY SMALL MOBILE
+   ============================================ */
+
+@media (max-width: 360px) {
+
+  .otp-inputs {
+    gap:
+      5px;
+  }
+
+
+  .otp-inputs .otp-box {
+    width:
+      37px;
+
+    height:
+      47px;
+
+    flex-basis:
+      37px;
+
+    font-size:
+      1rem;
+  }
+
+
+  .auth-container {
+    padding:
+      26px 16px;
+  }
+
+
+  .profile-container {
+    padding:
+      26px 16px;
+  }
+
+}
+
+
+/* ============================================
+   24. REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .auth-container,
+  .profile-container,
+  .auth-step {
+    animation:
+      none !important;
+  }
+
+
+  .avatar-upload-btn,
+  .btn {
+    transition:
+      none !important;
+  }
+
+}

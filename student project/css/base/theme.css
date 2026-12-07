@@ -1,0 +1,60 @@
+/* Dark theme: overrides the design tokens only. Toggle via <html data-theme="dark">. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #8EA3FF;
+  --primary-dark: #7388F0;
+  --primary-light: #A9B8FF;
+  --secondary: #3ECFCB;
+  --accent: #F27088;
+  --success: #3BD13A;
+  --warning: #F2C230;
+  --danger: #FF6B5A;
+  --info: #3CCBF9;
+
+  --bg: #0E1320;
+  --bg-card: #171E2E;
+  --bg-card2: #1F2738;
+  --bg-glass: rgba(23, 30, 46, 0.94);
+
+  --sidebar-bg: #121828;
+  --sidebar-hover: rgba(255, 255, 255, .06);
+  --sidebar-text: #A3ADC2;
+  --sidebar-active: #4A62D8;
+  --sidebar-text-active: #FFFFFF;
+  --border: #2B3449;
+  --border-light: #252D40;
+
+  --text-primary: #E6EAF2;
+  --text-secondary: #A3ADC2;
+  --text-muted: #7C879E;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, .4);
+  --shadow: 0 4px 14px rgba(0, 0, 0, .45);
+  --shadow-lg: 0 12px 30px rgba(0, 0, 0, .55);
+}
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea {
+  background: var(--bg-card2);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+:root[data-theme="dark"] ::placeholder { color: var(--text-muted); }
+:root[data-theme="dark"] img { filter: brightness(.92); }
+
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 38px; height: 38px; border-radius: 10px; cursor: pointer; font-size: 1.05rem;
+  background: var(--bg-card2); color: var(--text-primary); border: 1px solid var(--border-light);
+}
+.theme-toggle:hover { border-color: var(--primary); }
+.theme-toggle-float { position: fixed; top: 14px; right: 14px; z-index: 50; }
+
+:root[data-theme="dark"] .btn-primary { background: #4A62D8; border-color: #4A62D8; color: #fff; }
+:root[data-theme="dark"] .btn-primary:hover { background: #5A72E8; }
+:root[data-theme="dark"] .btn-secondary { background: var(--bg-card2); border-color: var(--border); color: var(--text-primary); }
+:root[data-theme="dark"] .welcome-banner { background: linear-gradient(120deg, #34499E, #4A62D8); box-shadow: none; }
+:root[data-theme="dark"] .tone-blue { background: rgba(110, 140, 255, .18); } :root[data-theme="dark"] .tone-teal { background: rgba(24, 184, 201, .18); }
+:root[data-theme="dark"] .tone-amber { background: rgba(245, 165, 36, .18); } :root[data-theme="dark"] .tone-rose { background: rgba(242, 112, 136, .18); }
+:root[data-theme="dark"] .tone-green { background: rgba(52, 210, 123, .18); }
+:root[data-theme="dark"] .auth-hero { background: linear-gradient(140deg, #1E2B6B 0%, #2F44A8 60%, #4A62D8 100%); }

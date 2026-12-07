@@ -1,0 +1,26 @@
+  <!-- ===== OWNER PANEL ===== -->
+  <div id="owner-screen" class="screen hidden">
+    <aside class="t-sidebar" id="owner-sidebar" aria-label="Menu">
+      <div class="t-brand"><span class="brand-mark">C</span><span>Campus</span><button type="button" class="t-menu-x" onclick="staffMenu(false)" aria-label="Close menu">✕</button></div>
+      <div class="t-profile">
+        <span id="owner-avatar"></span>
+        <div><strong id="owner-name">Owner</strong><span class="muted" id="owner-meta"></span></div>
+      </div>
+      <nav class="t-nav" id="owner-tabs" aria-label="Owner sections"></nav>
+      <div class="t-foot"><button class="btn btn-secondary btn-sm other-acct" onclick="openOtherAccount()" title="Opens the sign-in page in a new tab; you stay signed in here">＋ Another account (new tab)</button><button class="btn btn-secondary btn-sm" onclick="portalLogout()">Logout</button></div>
+    </aside>
+    <div class="t-main">
+      <div class="t-overlay" onclick="staffMenu(false)" hidden></div>
+      <header class="portal-topbar">
+        <button type="button" class="menu-btn t-menu-btn" onclick="staffMenu()" aria-label="Open menu" aria-controls="owner-sidebar" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <div class="quick-search"><span aria-hidden="true">🔍</span><input id="o-qs-input" placeholder="Search pages" autocomplete="off" aria-label="Search pages" /><div class="qs-list hidden" id="o-qs-list"></div></div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"></button>
+          <button class="top-avatar" id="owner-top-avatar" onclick="ownerGo('profile')" aria-label="My profile">O</button>
+        </div>
+      </header>
+      <div class="portal-main"><div id="owner-head"></div><div id="owner-body"></div></div>
+    </div>
+  </div>

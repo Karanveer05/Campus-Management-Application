@@ -1,0 +1,289 @@
+/* ====== POLISH: loaded last. Comfortable touch targets, instant click feedback, busy buttons, the offline bar, in-app dialogs, readable text that
+   never spills out, and thin scrollbars. Layer order used across the app (keep new things inside it):
+   page content 1 · sticky bars 5-20 · dropdowns / pop-overs 100-3100 · meeting room 1900-2000 · modals 9000 · in-app dialogs 9400 · sign-in prompt 9500 ·
+   offline bar 9600 · toasts 9999 */
+
+/* ---------- never sideways, text never runs out of its box ---------- */
+html, body { max-width: 100%; overflow-x: clip; }                 /* clip, not hidden: hidden would break the sticky top bar and quiz timer */
+body { overflow-wrap: break-word; -webkit-tap-highlight-color: transparent; }
+img, video, canvas { max-width: 100%; }
+/* (break-word, inherited from body, only breaks a word that cannot fit. Not "anywhere": that lets a table squeeze its columns to one letter wide.) */
+p, li, td, .prewrap, .modal-box p { line-height: 1.55; }
+.dt-tools, .dt-bar, .tf-actions, .modal-actions, .hod-ml, .gp-mact, .pj-btns { flex-wrap: wrap; }
+[id] { scroll-margin-top: 84px; }                                  /* a jump to a heading is not hidden under the sticky top bar */
+
+/* ---------- touch screens and narrow windows: every control at least 44 px ---------- */
+button, a, [role="button"], [role="tab"], label, summary, select { touch-action: manipulation; }   /* no 300 ms tap delay */
+@media (pointer: coarse), (max-width: 900px) {
+  .btn, .btn-sm, .tab-btn, .nav-item, .pager button, .ss-tab, .ns-tab, summary,
+  select, .dt-size, .dt-search,
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]):not([type="hidden"]) { min-height: 44px; }
+  .btn-sm { padding-top: 8px; padding-bottom: 8px; }
+  .icon-btn, .theme-toggle, .menu-btn, .sidebar-close, .toast-x, .pager button, .top-avatar, .t-avatar-btn, .notification-bell,
+  .cal-nav, .gp-glass, .cs-del, .chip-x { min-width: 44px; min-height: 44px; }
+  .notification-bell { display: inline-grid; place-items: center; }
+  .btn, select { min-width: 44px; }
+  .seg button, .ss-daychip, button.chip, .ex-link, td a.link, #on-addlink { min-height: 44px; display: inline-flex; align-items: center; }
+  .seg button, .ss-daychip { min-width: 44px; justify-content: center; }
+  .datenav button, .ex-nav button { min-width: 44px; min-height: 44px; }
+  input[type="file"] { min-height: 44px; padding-top: 8px; padding-bottom: 8px; }
+  input[type="checkbox"], input[type="radio"] { width: 24px; height: 24px; }
+  td.tick-cell, th.tick-cell { cursor: pointer; min-width: 48px; }                /* a lone checkbox in a table cell: the whole cell ticks it (see js/core/ux.js) */
+  label:has(> input[type="checkbox"]), label:has(> input[type="radio"]) { min-height: 44px; display: inline-flex; align-items: center; gap: 10px; }
+  td .btn, td .icon-btn { margin: 2px 0; }
+}
+
+/* ---------- staff / owner menu: below 900 px a drawer from the left (it used to be one 5,000-px-wide sideways strip of every page) ---------- */
+.t-menu-btn, .t-menu-x { display: none; }
+@media (max-width: 900px) {
+  .t-menu-btn { display: inline-grid; place-items: center; flex: none; width: 44px; height: 44px; border: 0; border-radius: 10px; background: none; color: var(--text-primary); cursor: pointer; }
+  .t-menu-btn:hover { background: var(--bg-card2); }
+  .t-sidebar { position: fixed; top: 0; left: 0; bottom: 0; z-index: 1500; width: min(300px, 86vw); height: 100dvh; flex-direction: column; align-items: stretch;
+    overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; border-right: 1px solid var(--border-light); border-bottom: 0;
+    transform: translateX(-105%); visibility: hidden; transition: transform .25s ease, visibility 0s linear .25s; }
+  .t-sidebar.open { transform: none; visibility: visible; transition: transform .25s ease; box-shadow: 0 10px 40px rgba(15, 23, 42, .3); }
+  .t-brand { border-bottom: 1px solid var(--border-light); padding: 14px 16px; }
+  .t-brand span:last-of-type { display: inline; }
+  .t-profile, .t-foot, .t-foot .other-acct { display: flex; }
+  .t-foot { flex-direction: column; }
+  .t-menu-x { display: inline-grid; place-items: center; margin-left: auto; width: 44px; height: 44px; border: 0; border-radius: 10px; background: none; color: var(--text-secondary); font-size: 1.1rem; cursor: pointer; }
+  .t-menu-x:hover { background: var(--bg-card2); }
+  .t-nav { flex-direction: column; padding: 6px 12px; }
+  .t-nav .tab-btn { width: 100%; padding: 11px 14px; }
+  .t-overlay { position: fixed; inset: 0; z-index: 1400; background: rgba(15, 23, 42, .42); }
+  .t-overlay[hidden] { display: none; }
+  body.t-menu-open { overflow: hidden; }                            /* the page behind does not scroll while the menu is open */
+}
+@media (prefers-reduced-motion: reduce) { .t-sidebar { transition: none !important; } }
+
+/* ---------- instant feedback on press ---------- */
+.btn, .icon-btn, .tab-btn, .nav-item, .pager button, .clickable, .ss-tab, [role="button"] { transition: transform .08s ease, background-color .15s ease, border-color .15s ease, color .15s ease; }
+.btn:active:not(:disabled), .icon-btn:active:not(:disabled), .tab-btn:active, .nav-item:active, .pager button:active:not(:disabled), .clickable:active, .ss-tab:active { transform: scale(.97); }
+
+/* ---------- a button that is working: a small spinner, same size, no double clicks ---------- */
+.is-busy { pointer-events: none; cursor: progress; }
+.is-busy:disabled { opacity: .85; }
+.is-busy::after { content: ""; display: inline-block; width: .95em; height: .95em; margin-left: 8px; vertical-align: -.15em; border: 2px solid currentColor;
+  border-right-color: transparent; border-radius: 50%; animation: ux-spin .7s linear infinite; }
+button[aria-busy="true"]:not(.is-busy) { cursor: progress; }
+@keyframes ux-spin { to { transform: rotate(360deg); } }
+
+/* ---------- fields that need fixing, everywhere (not only the sign-in page) ---------- */
+[aria-invalid="true"] { border-color: var(--danger, #dc2626) !important; outline: 2px solid color-mix(in srgb, var(--danger, #dc2626) 25%, transparent); }
+summary:focus-visible, .pager button:focus-visible, .toast-x:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+
+/* ---------- toasts ---------- */
+.toast .toast-msg { flex: 1; white-space: pre-line; }
+.toast-x { flex: none; margin-left: auto; width: 28px; height: 28px; display: grid; place-items: center; border: 0; border-radius: 50%; background: transparent; color: inherit;
+  opacity: .6; cursor: pointer; font-size: .85rem; }
+.toast-x:hover { opacity: 1; background: var(--bg-card2); }
+
+/* ---------- offline bar ---------- */
+#net-bar { position: fixed; top: 12px; left: 50%; transform: translateX(-50%); z-index: 9600; max-width: calc(100vw - 32px); padding: 10px 18px; border-radius: 999px;
+  background: #92400e; color: #fff; font-size: .9rem; font-weight: 600; box-shadow: 0 6px 20px rgba(0, 0, 0, .25); text-align: center; }
+#net-bar.ok { background: #166534; }
+
+/* ---------- in-app confirm / prompt ---------- */
+.ui-dialog .modal-box h3 { margin: 0 0 8px; }
+.ui-dialog #uid-m { white-space: pre-line; color: var(--text-secondary); margin: 0 0 16px; }
+.ui-dialog #uid-m:empty { display: none; }
+.ui-dialog .portal-field { margin-bottom: 8px; }
+.ui-dialog input, .ui-dialog textarea { width: 100%; }
+
+/* ---------- scrolling: thin quiet scrollbars, no scroll chaining out of a panel ---------- */
+body * { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--text-secondary, #64748b) 40%, transparent) transparent; }
+/* Only pop-ups keep the scroll to themselves (so the page behind does not move). Never put "contain" on tables or the side menu: a table box only scrolls
+   sideways, and with "contain" the mouse wheel over a table stopped scrolling the page at all. */
+.modal-box, .notif-modal, #notif-list { overscroll-behavior: contain; }
+.modal-box, .sidebar, .sidebar-nav, .table-wrap, .dt-wrap, .notif-modal, #notif-list { -webkit-overflow-scrolling: touch; }
+
+/* ---------- student notification panel: a small panel whose list scrolls (it used to grow taller than the screen, cut off, with no scrolling) ---------- */
+.notif-panel { display: flex; flex-direction: column; max-height: min(480px, calc(100dvh - var(--topbar-height, 64px) - 24px)); }
+.notif-panel .notif-header { flex: none; }
+#notif-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+#notif-list:focus-visible { outline: 3px solid var(--primary); outline-offset: -3px; }
+.modal-box { max-height: calc(100dvh - 32px); }
+
+/* =====================================================================================================================================================
+   PHONES (600 px and narrower): one layout for every phone, from a small Android (320) to a large iPhone (430)
+   ===================================================================================================================================================== */
+@media (max-width: 600px) {
+  /* the same 14 px side margin as the staff panels (the student pages had 28 px: a later desktop rule overrode the phone one) */
+  .page-body { padding-left: 14px; padding-right: 14px; }
+  .page-header, .page-head { padding-left: 0; padding-right: 0; }
+
+  /* type that scales with the screen, never too big for a small phone nor too small to read */
+  h1, .page-head h1, .page-header h1 { font-size: clamp(1.15rem, 5vw, 1.4rem); line-height: 1.25; }
+  h2, .welcome-banner h2, .hero-card h2, .page-hero h2 { font-size: clamp(1.1rem, 4.8vw, 1.35rem); line-height: 1.3; }
+  h3, .card h3, .dt-head h3 { font-size: clamp(1rem, 4.2vw, 1.12rem); line-height: 1.35; }
+  .empty-icon { font-size: 2rem; }
+  .empty-state { padding: 24px 12px; }
+  p, li { hyphens: auto; }
+
+  /* comfortable but not oversized boxes */
+  .form-card, .ss-card, .card.panel > .panel-body, .portal-card { padding: 16px; }
+  .dt-head, .dt-bar, .dt-foot { padding-left: 14px; padding-right: 14px; }
+  .dt-bar { gap: 10px; } .dt-bar .dt-search { width: 100%; }
+  .modal-container { padding: 12px; }
+  .modal-box { padding: 18px; }
+
+  /* top bar: one line on every phone. The page name is shown again just below as the page title, so on the smallest phones it is left out of the bar
+     instead of being cut in half or wrapping onto two lines */
+  .topbar { gap: 8px; padding-left: 10px; padding-right: 10px; }
+  .topbar-title { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: clamp(1rem, 4.4vw, 1.12rem); }
+  .topbar-actions { flex: none; gap: 6px; margin-left: auto; }
+  .t-main .portal-topbar { gap: 8px; }
+
+  /* nothing pushes past the screen edge: rows of buttons / chips wrap, flex and grid children may shrink */
+  .tdir-foot, .scard-foot, .btn-pair, .o-quick, .gp-mact, .chat-actions, .hw-meta, .chip-row, .page-header, .page-head { flex-wrap: wrap; }
+  .card, .card > *, [class*="grid"] > *, .kpi-body, .tdir-foot > *, .btn-pair > * { min-width: 0; }
+
+  /* one column on every phone: these grids were built with 240-340 px minimum columns, wider than a small phone (320 px leaves 292 px), so their
+     cards stuck out past the edge */
+  .portal-cards, .portal-cards.two, .syl-grid, .sgrid, .tdir-grid, .ev-layout, .advice-grid, .tf-cards, .mt-grid, .ss-grid, .gp-wgrid, .hod-charts { grid-template-columns: minmax(0, 1fr); }
+  /* a tick-box row with a long email in it wraps instead of pushing past the edge */
+  label:has(> input[type="checkbox"]), label:has(> input[type="radio"]) { max-width: 100%; }
+  label:has(> input[type="checkbox"]) > *, label:has(> input[type="radio"]) > * { min-width: 0; overflow-wrap: anywhere; }
+
+  /* a long unbroken value (an email address, a long ID) inside a card breaks onto the next line instead of running off the screen.
+     (Not on table cells: there "anywhere" lets the table squeeze its columns to one letter wide.) */
+  .card :is(b, strong, a, dd, .muted, .small), .t-profile, .kv-val { overflow-wrap: anywhere; }
+
+  /* an open chat's header: back, the person, and ⋮ (search, mute and info are in ⋮; info also opens by tapping the name). With four more icon
+     buttons the name was squeezed to "Dr / Neha / Bans" */
+  .chat-head { gap: 8px; padding: 8px 10px; }
+  .chat-head #ch-find, .chat-head #ch-mute, .chat-head #ch-info { display: none; }
+  .chat-head .head-id { gap: 10px; }
+  .chat-head .ch-title strong { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; overflow-wrap: normal; }
+  .chat-head .chat-actions { flex: none; flex-wrap: nowrap; }
+
+  /* chat: the list is never wider than the phone */
+  .chat { grid-template-columns: minmax(0, 1fr); height: calc(100dvh - 170px); }
+  .chat-side, .chat-main { min-width: 0; }
+  .chat-side header { flex-wrap: wrap; gap: 8px; }
+
+  /* window buttons stay in reach at the bottom of a long window (the thumb zone) */
+  .modal-box > .modal-actions:last-child { position: sticky; bottom: -18px; z-index: 2; margin: 14px -18px -18px; padding: 12px 18px;
+    background: var(--bg-card); border-top: 1px solid var(--border-light); }
+  .form-card > .btn-primary:last-child { position: sticky; bottom: 12px; z-index: 2; width: 100%; box-shadow: 0 6px 18px rgba(15, 23, 42, .18); }
+  .tf-actions { position: sticky; bottom: 0; z-index: 2; padding: 10px 0; background: var(--bg); }
+
+  /* list tables become one card per row: every value readable, no sideways swiping. Each cell is labelled with its column (js/core/ux.js) */
+  table.to-cards thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  table.to-cards, table.to-cards > tbody, table.to-cards > tbody > tr, table.to-cards > tbody > tr > td { display: block; width: 100%; }
+  table.to-cards { min-width: 0 !important; border: 0; }
+  table.to-cards > tbody > tr { margin: 0 0 12px; padding: 4px 14px; border: 1px solid var(--border-light); border-radius: 12px; background: var(--bg-card); box-shadow: var(--shadow-sm); }
+  /* the label sits in a fixed left column; the cell's own content (text, a second line, buttons) flows normally on the right */
+  /* !important: some pages give their table cells their own padding / display (Subject: the value slid under its label) */
+  table.to-cards > tbody > tr > td { position: relative !important; min-height: 2.9em; padding: 9px 0 9px calc(36% + 10px) !important; display: block !important; border: 0; border-bottom: 1px dashed var(--border-light);
+    text-align: left !important; white-space: normal; overflow-wrap: break-word; min-width: 0; width: 100% !important; }
+  table.to-cards > tbody > tr > td:last-child { border-bottom: 0; }
+  table.to-cards > tbody > tr > td::before { content: attr(data-label); position: absolute !important; left: 0 !important; top: 11px; width: 36% !important; max-width: calc(36% + 4px); font-size: .72rem; font-weight: 700;
+    letter-spacing: .03em; text-transform: uppercase; color: var(--text-muted); line-height: 1.3; overflow-wrap: break-word; }
+  table.to-cards > tbody > tr > td[data-label=""] { padding-left: 0 !important; min-height: 0; }
+  table.to-cards > tbody > tr > td[data-label=""]::before { display: none; }
+  table.to-cards > tbody > tr > td.tick-cell { display: flex !important; align-items: center; min-height: 44px; }
+  table.to-cards > tbody > tr > td, table.to-cards > tbody > tr > td * { white-space: normal !important; }   /* older "td:last-child { nowrap }" rules win otherwise */
+  table.to-cards .row-who, table.to-cards .row-who > * { min-width: 0; }
+  /* the buttons of a row get the whole width of the card, at the bottom, easy to reach */
+  table.to-cards > tbody > tr > td:is([data-label="Action"], [data-label="Actions"], [data-label=""]):has(.btn, .icon-btn, button) { padding-left: 0 !important; display: flex !important; flex-wrap: wrap; gap: 8px; }
+  table.to-cards > tbody > tr > td:is([data-label="Action"], [data-label="Actions"]):has(.btn, .icon-btn, button)::before { display: none; }
+  .table-wrap:has(> table.to-cards), .dt-wrap:has(> table.to-cards) { overflow: visible; padding: 4px 14px 0; border: 0; }
+}
+/* tables that still scroll sideways (wider screens, or kept as tables) show a soft shadow at the edge that can be swiped */
+.table-wrap, .dt-wrap {
+  background: linear-gradient(to right, var(--bg-card) 30%, transparent) left / 32px 100% no-repeat local,
+              linear-gradient(to left, var(--bg-card) 30%, transparent) right / 32px 100% no-repeat local,
+              radial-gradient(farthest-side at 0 50%, rgba(15, 23, 42, .16), transparent) left / 12px 100% no-repeat scroll,
+              radial-gradient(farthest-side at 100% 50%, rgba(15, 23, 42, .16), transparent) right / 12px 100% no-repeat scroll;
+  background-color: var(--bg-card);
+}
+@media (max-width: 380px) { .topbar-title { display: none; } }
+/* file viewer: a full-screen layer with the file, and Download / Close at the top */
+.file-view { position: fixed; inset: 0; z-index: 9300; display: flex; flex-direction: column; background: var(--bg); }
+.fv-head { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--bg-card); border-bottom: 1px solid var(--border-light); }
+.fv-name { flex: 1; min-width: 0; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fv-x { flex: none; width: 44px; height: 44px; border: 0; border-radius: 10px; background: none; color: var(--text-secondary); font-size: 1.15rem; cursor: pointer; }
+.fv-x:hover { background: var(--bg-card2); }
+.fv-body { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.fv-frame { width: 100%; height: 100%; border: 0; display: block; background: #525659; }
+.fv-center { min-height: 100%; display: grid; place-items: center; padding: 16px; }
+.fv-img { max-width: 100%; max-height: calc(100dvh - 100px); object-fit: contain; border-radius: 6px; box-shadow: var(--shadow-lg); }
+.fv-media { max-width: 100%; max-height: calc(100dvh - 100px); }
+.fv-text { margin: 0; padding: 18px; white-space: pre-wrap; overflow-wrap: anywhere; font: .9rem/1.55 ui-monospace, Consolas, monospace; color: var(--text-primary); }
+.fv-doc, .fv-slides { max-width: 860px; margin: 0 auto; padding: 22px 18px 40px; }
+.fv-doc p { margin: 0 0 10px; line-height: 1.6; } .fv-doc .fv-li { padding-left: 14px; } .fv-doc h2, .fv-doc h3, .fv-doc h4 { margin: 18px 0 8px; }
+.fv-table { overflow-x: auto; margin: 0 0 14px; }
+.fv-table table { border-collapse: collapse; min-width: 100%; } .fv-table td, .fv-table th { border: 1px solid var(--border-light); padding: 6px 10px; text-align: left; vertical-align: top; white-space: nowrap; }
+.fv-table th { background: var(--bg-card2); font-weight: 700; }
+.fv-sheet { margin: 18px 14px 8px; } .file-view .fv-sheet + .fv-table, .file-view > .fv-body > .fv-table { margin-left: 14px; margin-right: 14px; }
+.fv-slide { position: relative; margin: 0 0 16px; padding: 22px 20px 16px; border: 1px solid var(--border-light); border-radius: 12px; background: var(--bg-card); box-shadow: var(--shadow-sm); }
+.fv-slide h3 { margin: 0 0 10px; } .fv-slide p { margin: 0 0 6px; }
+.fv-num { position: absolute; top: 8px; right: 12px; font-size: .72rem; color: var(--text-muted); }
+.fv-note { margin: 12px 16px; padding: 10px 12px; border-radius: 10px; background: var(--bg-card2); color: var(--text-secondary); font-size: .88rem; }
+.fv-none { padding: 40px 16px; }
+body.fv-open { overflow: hidden; }
+
+/* taking attendance: four buttons per student instead of a dropdown */
+.att-pick { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
+.att-pick label { position: relative; display: inline-flex; cursor: pointer; }
+.att-pick input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.att-pick span { display: inline-flex; align-items: center; justify-content: center; min-width: 76px; min-height: 40px; padding: 6px 12px; border: 1px solid var(--border);
+  border-radius: 10px; background: var(--bg-card); color: var(--text-secondary); font-weight: 700; font-size: .88rem; transition: background-color .12s, color .12s, border-color .12s; }
+.att-pick label:hover span { border-color: var(--primary); }
+.att-pick input:focus-visible + span { outline: 3px solid var(--primary); outline-offset: 2px; }
+.att-pick .ap-present input:checked + span { background: #16a34a; border-color: #16a34a; color: #fff; }
+.att-pick .ap-absent input:checked + span { background: #dc2626; border-color: #dc2626; color: #fff; }
+.att-pick .ap-late input:checked + span { background: #0284c7; border-color: #0284c7; color: #fff; }
+.att-pick .ap-halfday input:checked + span { background: #64748b; border-color: #64748b; color: #fff; }
+@media (pointer: coarse), (max-width: 900px) { .att-pick span { min-height: 44px; } }
+@media (max-width: 600px) {
+  .roster .roster-row:has(.att-pick) { flex-wrap: wrap; row-gap: 8px; }
+  .roster .roster-row .att-pick { flex: 1 1 100%; margin-left: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .att-pick span { min-width: 0; width: 100%; padding: 6px 4px; font-size: .82rem; }
+}
+
+/* a big upload being applied: a progress bar under the buttons */
+.o-progress { margin: 12px 0; padding: 14px 16px; border: 1px solid var(--border-light); border-radius: 12px; background: var(--bg-card); }
+.o-progress-text { margin-bottom: 8px; font-weight: 600; }
+
+/* notification panel: Read all · Clear all */
+.notif-acts { display: inline-flex; gap: 14px; align-items: center; }
+.notif-header .notif-acts button.danger { color: var(--danger, #dc2626); }
+
+/* day picker over a week (Class Timetable, Self Study week): only below 900 px; a desktop shows the whole week */
+.day-pick { display: none; }
+@media (max-width: 900px) {
+  .day-pick { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; margin: 0 0 8px; scrollbar-width: none; scroll-snap-type: x proximity; }
+  .day-pick::-webkit-scrollbar { display: none; }
+  .day-pick button { flex: none; display: grid; justify-items: center; gap: 2px; min-width: 58px; min-height: 52px; padding: 6px 10px; scroll-snap-align: center;
+    border: 1px solid var(--border-light); border-radius: 12px; background: var(--bg-card); color: var(--text-primary); cursor: pointer; font: inherit; }
+  .day-pick button b { font-size: .9rem; } .day-pick button small { font-size: .68rem; color: var(--text-muted); }
+  .day-pick button.is-today { border-color: var(--primary); }
+  .day-pick button.on { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .day-pick button.on small { color: rgba(255, 255, 255, .85); }
+  .day-pick-board > .tt-col:not(.pick-on), .day-pick-board > .ss-wday:not(.pick-on) { display: none !important; }
+  .day-pick-board:not([data-day="all"]) { grid-template-columns: minmax(0, 1fr) !important; }
+}
+
+/* small column charts with date labels (Gym sessions per week): the label sits under the chart, tilted 45°, on one line. It used to sit inside the
+   column, wrap to "14 / Sept" and stand inside the bars */
+.ss-spark.tilt { margin-bottom: 52px; }
+.ss-spark.tilt .ss-bar-col { position: relative; }
+.ss-spark.tilt .ss-bar-col small { position: absolute; top: calc(100% + 8px); right: 50%; white-space: nowrap; line-height: 1; transform: rotate(-45deg); transform-origin: top right; }
+
+/* syllabus topic rows (name | progress bar | status pill): the bar had a 120 px minimum inside a 90 px column, so it ran under the pill on every screen */
+.topic-row { grid-template-columns: minmax(0, 1fr) minmax(56px, 110px) auto; }
+.topic-row .mini-bar { min-width: 0; }
+.topic-row > span:first-child { min-width: 0; overflow-wrap: break-word; }
+/* a label wrapping a field in a wrapping row of fields: it may not shrink below a usable width (the Subject dropdown was squeezed to 43 px, its word
+   "Subject" stacked letter by letter) */
+.ss-form > label { flex: 1 1 150px; min-width: 0; }
+.ss-form > label > select, .ss-form > label > input:not([type="checkbox"]):not([type="radio"]) { width: 100%; }
+/* the owner's top-bar picture is just their initial: show it as the same round badge as everyone else's (it showed as a stray letter) */
+#owner-top-avatar { width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 50%; background: var(--primary); color: #fff; font-weight: 800; font-size: .95rem; }             /* the smallest phones: the bar keeps its buttons whole */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .is-busy::after, .spinner { animation-duration: 1.2s !important; animation-iteration-count: infinite !important; }   /* a working sign still turns, slowly */
+}

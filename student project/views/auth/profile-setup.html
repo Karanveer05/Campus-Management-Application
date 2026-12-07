@@ -1,0 +1,86 @@
+  <!-- ===== PROFILE SETUP ===== -->
+  <div id="profile-screen" class="screen hidden">
+    <div class="profile-bg"></div>
+    <div class="profile-container">
+      <div class="profile-header">
+        <div class="profile-avatar-upload">
+          <div class="avatar-circle" id="avatar-preview">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="white" stroke-width="2"/><circle cx="12" cy="7" r="4" stroke="white" stroke-width="2"/></svg>
+          </div>
+          <button class="avatar-upload-btn" onclick="document.getElementById('avatar-input').click()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <input type="file" id="avatar-input" accept="image/*" hidden onchange="previewAvatar(this)" />
+        </div>
+        <h2>Setup Your Profile</h2>
+        <p>Tell us about yourself</p>
+      </div>
+      <div class="profile-form">
+        <div class="form-row">
+          <div class="input-group">
+            <label>Full Name *</label>
+            <input type="text" id="p-name" placeholder="Enter your full name" />
+          </div>
+          <div class="input-group">
+            <label>Roll Number *</label>
+            <input type="text" id="p-roll" placeholder="e.g. CS21B001" />
+          </div>
+        </div>
+        <div class="input-group">
+          <label>College Name *</label>
+          <input type="text" id="p-college" placeholder="Enter your college name" />
+        </div>
+        <div class="form-row">
+          <div class="input-group">
+            <label>Branch *</label>
+            <select id="p-branch">
+              <option value="">Select Branch</option>
+              <option>Computer Science</option>
+              <option>Information Technology</option>
+              <option>Electronics & Communication</option>
+              <option>Mechanical Engineering</option>
+              <option>Civil Engineering</option>
+              <option>Electrical Engineering</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label>Semester *</label>
+            <select id="p-sem">
+              <option value="">Semester</option>
+              <option>1st</option><option>2nd</option><option>3rd</option>
+              <option>4th</option><option>5th</option><option>6th</option>
+              <option>7th</option><option>8th</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="input-group">
+            <label>Section</label>
+            <input type="text" id="p-section" placeholder="e.g. A, B, C" />
+          </div>
+          <div class="input-group">
+            <label>Email</label>
+            <input type="email" id="p-email" placeholder="your@email.com" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="input-group">
+            <label>Accommodation</label>
+            <select id="p-accom">
+              <option>Day Scholar</option>
+              <option>Hostel</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label>Target %</label>
+            <input type="number" id="p-target" placeholder="e.g. 85" min="1" max="100" />
+          </div>
+        </div>
+        <button class="btn btn-primary full-width" onclick="saveProfile()">
+          <span>Complete Setup</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>

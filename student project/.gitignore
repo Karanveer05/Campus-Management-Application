@@ -1,0 +1,3 @@
+
+server/sms_outbox.log
+server/email_outbox.log

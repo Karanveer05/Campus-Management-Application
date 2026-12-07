@@ -1,0 +1,329 @@
+Subject Code: PECS-128 
+Subject Name: Web Technologies 
+ 
+Programme: B.Tech.(CSE) L: 3 T: 0 P: 0 
+Semester: 7 
+Teaching Hours: 36 Hours 
+Theory/Practical: Theory 
+Credits: 3 
+Internal Marks: 40 
+Percentage of Numerical/Design/Programming Problems: 50% 
+External Marks: 60 
+Duration of End Semester Exam(ESE): 3hrs 
+Total Marks: 100 
+Course Status: Elective 
+  
+Prerequisite: Knowledge of basic programming skills. 
+ 
+Additional Material Allowed in ESE: [NIL] 
+ 
+On completion of the course, the student will have the ability to: 
+ 
+CO# 
+Course Outcomes(CO) 
+CO1 Provide an insight on the basics of internet technology. 
+CO2 Design web applications using HTML and CSS. 
+CO3 Build dynamic web pages using javascript for real world problems. 
+CO4 Design responsive web applications using Twitter Bootstrap, AngularJS and NodeJS. 
+CO5 Create dynamic and server-side web applications, using PHP and MYSQL. 
+CO6 Optimize websites for better search engine rankings and organic traffic growth 
+ 
+Detailed Contents: 
+Part-A 
+ 
+Introduction: History and evolution of Internet protocols, Internet addressing, Internet Service 
+Provider (ISP), Introduction to WWW, DNS, URLS, HTTP, HTTPS, SSL, Web browsers, Cookies, 
+ 
+Web servers, Proxy servers, Web applications. 
+[6 hours] 
+ 
+HTML: Introduction to HTML and DHTML, History of HTML, Structure of HTML Document: 
+Text Basics, Structure of HTML Document: Images, Multimedia, Links, Audio, Video, Table and 
+Forms, Document Layout, HTML vs. DHTML, Meta tags, and Website structure. Overview and 
+ 
+features of HTML5. 
+[7 hours] 
+ 
+Style Sheets: Need for CSS, Introduction to CSS, Basic syntax and structure, Types of CSS – Inline, 
+Internal and External CSS style sheets. CSS Properties - Background images, Colors and properties, 
+Text Formatting, Margin, Padding, Positioning, CSS3- Animation, Page structure, Responsive 
+Design, Framework - Twitter Bootstrap 
+[5 hours] 
+ 
+Part-B 
+JavaScript: 
+Introduction, JavaScript‘s history and versions, Basic syntax, Variables, Data types, 
+
+Scheme and Syllabus of B.Tech. (2018 batch onwards) 
+Department of Computer Science and Engineering 
+167 
+ 
+Statements, Operators, Functions, Arrays, Objects, Dialog boxes, JavaScript DOM, JavaScript 
+ 
+Validations, Overview of AngularJS and NodeJS. 
+[6 Hours] 
+ 
+PHP and MySQL: Introduction and basic syntax -of PHP, Data types, Variables, Decision and looping 
+with examples, String, Functions, Array, Form processing, Cookies and Sessions Management, E-mail, 
+PHP-MySQL: Connection to server, Creating database, Selecting a database, Listing database, Listing 
+table names, Creating a table, inserting data, altering tables, queries, Deleting database, Deleting data and 
+ 
+tables, and Overview of Model View Controller platform 
+[8 Hours] 
+ 
+Search Engine Optimization: Deploying  a  website  on  server,  Search  engine  optimization  and  its 
+  
+different types, Web application testing and security, Web APIs 
+[4 Hours] 
+ 
+Text Books 
+ 
+1. DT Editorial Services, ―Web Technologies, Black Book, 2018‖, 1st Edition, Dreamtech Press. 
+ 
+2. Rajkamal, ―Internet and Web Technology‖, 1st Edition, Tata McGraw Hill. 
+ 
+3. Ray Rischpater, ―JavaScript JSON Cookbook‖, 1st Edition, Packt Publishing, 
+ 
+4. Laura Lemay, Rafe Colburn, Jennifer Kyrnin, ―Mastering Html, Css &amp; Javascript‖, 1st Edition 
+ 
+BPB Publications, 
+ 
+Reference Books 
+ 
+1. Ivan Bayross, ―Web Enabled Commercial Application Development using HTML, DHTML 
+JavaScript, Perl, CGI‖, 4th Edition, BPB Publications. 
+2. Peter Moulding, ―PHP Black Book‖, 1st Edition , Coriolis, 
+ 
+E-Books and Online learning material 
+ 
+1.  Twitter Bootstrap 
+ 
+https://www.syncfusion.com/succinctly-free-ebooks/twitterbootstrap4-succinctly/the-grids-the-grids- 
+ 
+the-beautiful-grids 
+ 
+2. PHP Programming https://en.wikibooks.org/wiki/PHP_Programming 
+ 
+3. HTML and CSS https://wtf.tw/ref/duckett.pdf 
+ 
+4. Search Engine Optimization 
+https://static.googleusercontent.com/media/www.google.com/sk//webmasters/docs/search-engine- 
+ 
+optimization-starter-guide.pdf 
+ 
+Online Courses and Video Lectures 
+ 
+1. ―Web Design for Beginners‖, 
+https://www.udemy.com/share/1013yI/ Accessed on August 30, 
+2021 
+ 
+2. ―Building web applications in PHP‖, https://www.coursera.org/learn/web-applications-
+php Accessed on August 30, 2021 
+ 
+
+Scheme and Syllabus of B.Tech. (2018 batch onwards) 
+Department of Computer Science and Engineering 
+168 
+ 
+Subject Code: - OECS-112 
+Subject Name: Web Technologies 
+Programme: B.Tech.(CSE) 
+L: 3 T: 0 P: 0 
+Semester: 8 
+Teaching Hours: 36 
+Theory/Practical: Theory 
+Credits: 3 
+Internal Marks: 40 
+Percentage of Numerical/Design/Programming Problems: 70% 
+External Marks: 60 
+Duration of End Semester Exam (ESE): 3 hrs 
+Total Marks: 100 
+Course Status: Open Elective 
+ 
+Additional Material Allowed in ESE: [NIL] 
+ 
+On completion of the course, the student will have the ability to: 
+ 
+CO# 
+Course Outcomes (CO) 
+CO1 
+Apply the knowledge of web technology stack to deploy various web services. 
+CO2 
+Analyze and evaluate web technology components for formulating web related 
+problems. 
+CO3 
+Design and develop client server internet application that accommodates user 
+specific requirements and constraints analysis. 
+CO4 
+Select latest web technologies and tools by conducting experiments with an 
+understanding of the limitations. 
+CO5 
+Apply advance concepts of web APIs to build web projects in multidisciplinary 
+environments. 
+CO6 
+Implement the concept for creating content based dynamic websites. 
+ 
+Detailed Contents: 
+ 
+PART-A 
+ 
+Introduction: History and evolution of Internet protocols, Internet addressing, Internet 
+Service Provider (ISP), Introduction to WWW, DNS, URLS, HTTP, HTTPS, SSL, Web 
+ 
+browsers, Cookies, Web servers, Proxy servers, Web applications. 
+[6 Hours] 
+ 
+HTML: Introduction  to  HTML  and  DHTML,  History  of  HTML,  Structure  of  HTML 
+ 
+Document: Text Basics, Structure of HTML Document: Images, Multimedia, Links, Audio, 
+
+Scheme and Syllabus of B.Tech. (2018 batch onwards) 
+Department of Computer Science and Engineering 
+189 
+ 
+ 
+Video, Table and Forms, Document Layout, HTML vs. DHTML, Meta tags, and Website 
+ 
+structure. Overview and features of HTML5. 
+[8 Hours] 
+ 
+Style Sheets: Need for CSS, Introduction to CSS, Basic syntax and structure, Types of CSS 
+ 
+– Inline, Internal and External CSS style sheets. CSS Properties - Background images, 
+ 
+Colors and properties, Text Formatting, Margin, Padding, Positioning etc. 
+[6 Hours] 
+ 
+PART - B 
+ 
+JavaScript: Introduction, JavaScript‘s history and versions, Basic syntax, Variables, Data 
+ 
+types, Statements, Operators, Functions, Arrays, Objects, JavaScript DOM. 
+[6 Hours] 
+ 
+PHP: Introduction and basic syntax -of PHP, Data types, Variables, Decision and looping 
+with examples, String, Functions, Array, Form processing, Cookies and Sessions 
+ 
+Management, E-mail. 
+[8 Hours] 
+ 
+SEO and CMS: Deploying a website on server, Search engine optimization and its different 
+ 
+types, Web application testing and security, Web APIs, CMS – WordPress. 
+[6 Hours] 
+ 
+Text Books 
+ 
+1. Jeffrey C. Jackson, ―Web Technologies: A Computer Science Perspective‖, Pearson 
+ 
+Education 
+ 
+2. Rajkamal, ―Internet and Web Technology‖, Tata McGraw Hill 
+ 
+3. Ray Rischpater, ―JavaScript JSON Cookbook‖, Packt Publishing. 
+ 
+Reference Books 
+ 
+1. Ivan Bayross, ―Web Enabled Commercial Application Development using HTML, 
+DHTML JavaScript, Perl, CGI‖, BPB Publications. 
+ 
+2. Peter Moulding, ―PHP Black Book‖, Coriolis. 
+ 
+E-Books and Online learning material 
+1. Twitter Bootstrap 
+https://www.syncfusion.com/succinctly-free-ebooks/twitterbootstrap4-succinctly/the- 
+grids-the-grids-the-beautiful-grids 
+Accessed on 09-July-2021 
+2. PHP Programming 
+https://en.wikibooks.org/wiki/PHP_Programming 
+Accessed on 09-July-2021 
+3. HTML and CSS 
+https://wtf.tw/ref/duckett.pdf 
+Accessed on 09-July-2021 
+4. Search Engine Optimization 
+https://static.googleusercontent.com/media/www.google.com/sk//webmasters/docs/searc 
+h-engine-optimization-starter-guide.pdf 
+Accessed on 09-July-2021 
+
+Scheme and Syllabus of B.Tech. (2018 batch onwards) 
+Department of Computer Science and Engineering 
+190 
+ 
+ 
+Online Courses and Video Lectures 
+ 
+1. https://www.udemy.com/share/1013yI/ 
+Accessed on 09-July-2021 
+ 
+2. https://www.coursera.org/learn/web-applications-php  Accessed on 09-July-2021 
+ 
+3. https://www.coursera.org/learn/single-page-web-apps-with-angularjs 
+ 
+Accessed on 09-July-2021 
+4.  https://www.udemy.com/share/1013wC/ 
+Accessed on 09-July-2021 
+ 
+
+Scheme and Syllabus of B.Tech. (2018 batch onwards) 
+Department of Computer Science and Engineering 
+191 
+ 
+Subject Code: PRCS-106 
+Subject Name: Technical Aptitude 
+Programme: B.Tech. (CSE) 
+L: 0 T: 0 P: 2 
+Semester: 7th  
+Teaching Hours: 24 
+Theory/Practical: Practical 
+Credits: 1 
+Internal Marks: 50 
+Percentage of Numerical/Design/Programming Problems: 
+100% 
+External Marks: 0 
+Duration of End Semester Exam (ESE): NA 
+Total Marks: 50 
+Elective Status: Compulsory 
+ 
+ 
+Prerequisites: Knowledge of core subjects 
+ 
+On completion of the course, the student will have the ability to: 
+ 
+ 
+CO# 
+Course Outcomes (CO) 
+CO1 
+Apply technical expertise in design, coding and testing principles in software systems 
+development projects. 
+CO2 
+Identify and use technical and analytical thinking to model the research based 
+problems and solve them. 
+CO3 
+Understand the use of technical aptitude in all the aspects of career and prepare for 
+them accordingly. 
+CO4 
+Solve different types of questions based on Core areas of Computer Science and 
+Engineering. 
+CO5 
+Speak fluently and confidently to demonstrate various techniques during 
+presentations. 
+CO6 
+Demonstrate corporate readiness in terms of attitude, communication, team work and 
+emotional balance 
+ 
+Detailed Contents: 
+  
+The course aims to make students industry ready with technical expertise and to conduct 
+research-based projects. The course is offered in the final year as a refresher course and 
+during the period they shall be prepared for various competitive exams. The students shall 
+be prepared in various core areas of Computer Science and Engineering such as Data 
+Structures, Digital Logic, Higher Level Programming constructs, Compilers and 
+Algorithms; Operating Systems; Computer Networks; Databases; Data Analytics; 
+Graphics Processor Unit; Computer and data security; Program Verification. 
+ 
+ 
+
+Scheme and Syllabus of B.Tech. (2018 batch onwards) 
+Department of Computer Science and Engineering 
+205 
+ 

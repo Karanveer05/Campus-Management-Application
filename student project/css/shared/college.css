@@ -1,0 +1,26 @@
+/* College website import card */
+.college-card { margin: 12px 0; padding: 16px; } .cc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; } .cc-head h3 { margin: 0 0 4px; }
+.cc-lines { display: grid; gap: 4px; margin-top: 8px; } .cc-lines .bad, .at-sum b.bad { color: var(--danger); }
+.cc-new { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 12px; padding: 10px 14px; border-radius: var(--radius); background: color-mix(in srgb, var(--primary) 10%, transparent); border: 1px solid var(--primary); }
+.college-note { margin: 8px 0 12px; padding: 10px 14px; border-radius: var(--radius); background: var(--bg-card2); color: var(--text-muted); font-size: .88rem; }
+.cc-list { max-height: 180px; } .cc-details { margin: 8px 0; } .cc-details summary { cursor: pointer; color: var(--primary); }
+
+.cc-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; } .cc-actions select { padding: 6px 10px; border-radius: var(--radius); border: 1px solid var(--border-light); background: var(--bg-card); color: var(--text-primary); }
+.cs-list-wrap { display: grid; gap: 8px; margin-top: 12px; } .cs-subj { border: 1px solid var(--border-light); border-radius: var(--radius); background: var(--bg-card2); }
+.cs-subj > summary { cursor: pointer; padding: 10px 14px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; } .cs-code { font-family: monospace; color: var(--primary); font-size: .85rem; }
+.cs-body { padding: 4px 16px 14px; } .cs-body h5 { margin: 14px 0 6px; } .cs-unit { margin: 8px 0; } .cs-unit-h { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; } .cs-unit-h span { color: var(--primary); font-size: .8rem; font-weight: 600; } .cs-unit p { margin: 2px 0 0; color: var(--text-muted); font-size: .9rem; line-height: 1.5; }
+.cs-list { margin: 0; padding-left: 20px; font-size: .9rem; line-height: 1.5; color: var(--text-muted); }
+
+.tt-tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 8px 0; } .tt-tools .portal-error { flex-basis: 100%; }
+.college-card .tt-tools { margin-top: 10px; }
+.up-list { display: grid; gap: 6px; max-height: 320px; overflow: auto; margin: 10px 0; } .up-row { display: grid; grid-template-columns: 64px 96px 96px 1fr 90px 32px; gap: 6px; align-items: center; }
+.up-row input, .up-row select { padding: 6px; border-radius: 6px; border: 1px solid var(--border-light); background: var(--bg-card); color: var(--text-primary); min-width: 0; }
+@media (max-width: 640px) { .up-row { grid-template-columns: 1fr 1fr 1fr; } }
+.portal-hint { display: block; font-size: .78rem; color: var(--text-muted); margin-top: 4px; }
+
+.cs-missing { margin: 10px 0; padding: 10px 14px; border: 1px dashed var(--border-light); border-radius: var(--radius); display: grid; gap: 6px; } .cs-miss { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.os-unit { padding: 6px 0; border-bottom: 1px solid var(--border-light); } .os-unit p { margin: 2px 0 0; font-size: .85rem; color: var(--text-muted); } .full { width: 100%; padding: 8px; border-radius: 8px; border: 1px solid var(--border-light); background: var(--bg-card); color: var(--text-primary); margin: 4px 0 8px; }
+.cs-del { border: 1px solid var(--border-light); background: var(--bg-card); color: var(--text-secondary, #888); border-radius: 50%; width: 24px; height: 24px; line-height: 1; cursor: pointer; flex: none; margin-right: 8px; }
+.cs-del:hover { color: #c0392b; border-color: #c0392b; }
+.cs-miss input[type=search] { width: 200px; }
+.cs-miss select, .cs-miss input[type=search] { max-width: 280px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--border-light); background: var(--bg-card); color: var(--text-primary); }

@@ -1,0 +1,4 @@
+# Only for the demo builder, the workflow PDF and browser checks (not needed to run the app)
+reportlab>=4.0
+playwright>=1.40
+pypdfium2>=4.0

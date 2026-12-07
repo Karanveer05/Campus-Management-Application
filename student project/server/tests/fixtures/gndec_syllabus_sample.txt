@@ -1,0 +1,555 @@
+B.Tech. (CSE), Scheme - 2024
+Course Code: BSCS101 
+Course Title: Applied Mathematics  
+Programme: B.Tech. L: 3 T: 1 P: 0 
+Credits: 4 
+Semester: 3 
+Theory/Practical: Theory 
+Teaching Hours: 45(L) + 15(T) = 60 hrs 
+Total Max. Marks: 
+100 
+Continuous Assessment (CA) 
+Marks: 40 
+End 
+Semester Examination (ESE) 
+Marks: 60 
+Minimum Percentage of Numerical / Design / Programming Problems in ESE: 95% 
+Duration of End Semester Examination (ESE): 3 hours 
+Course Type: Core Course 
+Prerequisites (if any): BSC102,  BSC104 
+Additional Material Allowed in ESE: NIL 
+On completion of the course, the student will have the ability to: 
+CO# 
+Course Outcomes 
+1 
+Apply concepts of inner product spaces to solve problems involving orthogonalization Gram 
+Schimdt process. 
+2 
+Use Laplace transforms to solve ordinary differential equations with initial conditions. 
+3 
+Apply Fourier integrals to solve problems in engineering. 
+4 
+Implement interpolation algorithm in computation tools for engineering applications. 
+5 
+Implement numerical techniques for solving algebraic equations and for performing 
+numerical integration.  
+ 
+Contents 
+Part-A 
+Unit-1 Laplace Transforms  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+11 (L)hrs 
+Definition and existence of Laplace Transforms, Laplace transforms of various standard functions, 
+properties of Laplace transforms, inverse Laplace transforms, transform of derivatives and integrals, 
+Transform of multiplication and division by t, convolution theorem, Laplace transform of unit step 
+function. Applications to solution of ordinary linear differential equations with constant coefficients, 
+Applications to solve initial and boundary value problems. 
+
+Unit-2 Fourier Series  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+12 (L)hrs 
+Introduction, even and odd functions, periodic functions, Dirichlet’s conditions for Fourier series, 
+Euler’s formulae for Fourier series expansion, change of interval, Half Range series expansions, Fourier 
+series on arbitrary intervals, Application of Fourier series to solve different waveforms. 
+Part-B 
+Unit-3 Numerical Methods 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+10 (L)hrs 
+Bisection Method, Newton Raphson Method to solve the algebraic equations, Simpon’s Method and 
+Trapezoidal method to evaluate the definite integral, interpolation, forward and backward differences, 
+Newton’s Forward Interpolation Formula and Newton’s Backward Interpolation formula. 
+Unit-4 Advanced Linear Algebra 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+12 (L)hrs 
+Solution of system of linear equations, Linear Spaces, Vector Spaces, Vector Sub Spaces, Basis and 
+dimension, Inner product, Gram Schmidt orthogonalization process, Eigen-values, Eigen-vectors and 
+Diagonalisation, Projection matrix, orthogonal matrix, idempotent Matrix, Partition matrix, Nullity, LU 
+decomposition. 
+Tutorials may be conducted in lab settings and SageMath/ GeoGebra/ GNU Octave could be used to 
+execute the lessons (as the case may be). 
+Text Books 
+1. B.S. Grewal, “Higher Engineering Mathematics”, 44th edition, Khanna Publishers, 2021. 
+2. M.K. Jain, S.R.K. Iyengar, R.K. Jain, “Numerical Methods for Scientific and Engineering 
+Computation”, 6th edition, Newage International Publishers, 2003. 
+ 
+Reference Books 
+1. Erwin Kreyszig, “Advanced Engineering Mathematics”, 9th edition, Wiley India Pvt Ltd, 2016. 
+2. B.S. Grewal, “Numerical methods in Engineering and Science with Programes in C, C++ & 
+Matlab”, 11th, Khanna Publishers, 2013 
+3. Axler, Sheldon, “Linear Algebra Done Right”, 4th, Cham, Switzerland: Springer International 
+Publishing, 2024. 
+4. Iyengar, T.K.V., B.Krishna Gandhi and S. Ranganatham & M.V.S.S.N. Prasad, “Laplace 
+Transforms, Numerical Methods & Complex Variables”, S. Chand Publishing, 2018. 
+5. Sreenadh, S, “Fourier Series and Integral Transforms”, New Delhi, India: S Chand, 2014. 
+6. Atkinson, Kendall, Nashville, TN “An Introduction to Numerical Analysis”, 2nd edition, John 
+Wiley & Sons, 1989. 
+7. Strang, Gilbert, “Introduction to Linear Algebra”, 6th edition, Wellesley, MA: Wellesley-
+Cambridge Press, 2023. 
+ 
+Online Learning Materials 
+1. https://www.cimt.org.uk/projects/mepres/alevel/fstats_ch5.pdf                 
+
+Accessed on April 12,2025 
+2. https://www.cs.ox.ac.uk/files/12921/book.pdf            
+                         
+Accessed on April 14,2025 
+3. https://www.youtube.com/watch?v=nH05UiErAX4                             
+ 
+Accessed on April 12,2025 
+4. https://www.youtube.com/watch?v=d7NF-_8vVv4&t=2s 
+Accessed on April 14,2025 
+5. https://www.webpages.uidaho.edu/~stevel/519/Applied%20Multivariate%20Statistical%20An
+alysis%20by%20Johnson%20and%20Wichern.pdf  
+Accessed on April 14,2025 
+6. http://ndl.ethernet.edu.et/bitstream/123456789/55096/1/Tsuneo%20Arakawa.pdf    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Accessed on April 14,2025 
+ 
+Supplementary SWAYAM Course 
+Sr. 
+No. 
+Course 
+Name 
+Instructor 
+Host Institute 
+URL 
+1 
+Linear 
+Algebra 
+ 
+Prof. Pranav 
+Haridas  
+Kerala School of 
+Mathematics 
+https://onlinecourses.nptel.ac.in/noc25_ma3
+7/preview 
+2 
+Numerical 
+Analysis 
+ 
+Prof. S. Baskar      IIT Bombay 
+https://onlinecourses.nptel.ac.in/noc25_ma4
+1/preview 
+3 
+Fourier 
+Analysis and 
+its 
+applications 
+Prof. Gopala 
+Krishna 
+Srinivasan 
+IIT Bombay 
+https://onlinecourses.nptel.ac.in/noc25_ma2
+3/preview 
+ 
+ 
+
+Course Code: CCS113 
+Course Title: Design and Analysis of Algorithms 
+ 
+Programme: B.Tech. 
+L: 3 T: 0 P: 2 
+Credits: 4 
+Semester: 5 
+Theory/Practical/ 
+Integrated: Integrated 
+Teaching Hours: 45(L)+30(P) = 75 
+hrs 
+Total Max. Marks: 
+150 
+Continuous Assessment 
+(CA) Marks: 90 
+End Semester Examination (ESE) 
+Marks: 60 
+Minimum Percentage of Numerical / Design / Programming Problems in ESE: 90% 
+Duration of End Semester Examination (ESE): 3 hours 
+Course Type: Core Course 
+ 
+Prerequisites (if any): CCS102 
+On completion of the course, the student will have the ability to: 
+CO# 
+Course Outcomes 
+1 
+Evaluate the time and space complexity of recursive and non-recursive algorithms. 
+2 
+Apply divide-and-conquer strategies to construct efficient algorithmic solutions. 
+3 
+Implement Breadth-First Search (BFS) and Depth-First Search (DFS) techniques for 
+solving graph-based problems. 
+4 
+Solve optimization problems using appropriate greedy algorithm strategies. 
+5 
+Design Dynamic Programming solutions to solve complex optimization problems. 
+6 
+Optimize solution strategies for NP-complete problems using reductions and 
+approximation algorithms. 
+ 
+Contents 
+Part-A 
+Unit-1 Introduction  
+ 
+ 
+ 
+ 
+ 
+ 
+                               4(L) hrs  
+Algorithm design and representation, Performance analysis- Space complexity, Time complexity, 
+Asymptotic Notations- Big-Oh (O), Omega (Ω), Theta (Θ), and Little-oh (o), Little Omega (ω) 
+Notation, Mathematical analysis of non-recursive and recursive algorithms with examples. 
+ 
+Unit-2   Divide and Conquer                                          
+ 
+ 
+ 
+                   5(L) hrs 
+General method, solving recurrences using recurrence trees, repeated substitution, statement of Master 
+Theorem, applications – Binary search, Merge sort, Quick sort, Strassen’s Matrix Multiplication, 
+Finding the maximum and minimum. 
+ 
+
+Unit-3 Applications of Graph Traversal Techniques  
+ 
+ 
+ 
+                    6(L)hrs 
+Representation of graphs, Breadth-First Search method for Single Source Shortest Path on unweighted 
+graphs, Depth First Search using queue, types of connected, biconnected and strongly connected 
+components in directed graphs, topological sorting using Directed Acyclic Graph (DAG). 
+ 
+Unit-4 Greedy Algorithms   
+ 
+ 
+ 
+ 
+ 
+ 
+                   7(L)hrs 
+Greedy choice, optimal substructure property, minimum spanning trees-Prim’s and Kruskal’s, shortest 
+path using Dijkstra, Bellman Ford, fractional knapsack, Job Sequencing with Deadline, Activity 
+Selection Problem, Travelling salesperson problem and Huffman coding.     
+ 
+ 
+                                                                 
+                                                                                    Part-B 
+Unit-5 Dynamic Programming 
+ 
+ 
+ 
+     
+  
+                               7(L)hrs 
+Introduction to dynamic programming and application of the algorithm to solve multistage graphs with 
+Forward and backward approach, edit distance, matrix chain multiplication, All pairs shortest path 
+problem using Floyd-Warshall algorithm and 0/1 Knapsack problem. 
+ 
+Unit-6 String Matching                                              
+ 
+ 
+ 
+                   5(L)hrs 
+Introduction, Brute Force algorithm, Rabin-Karp algorithm using Hashing Technique, KMP algorithm 
+with π Table, Boyer-Moore algorithm using Bad Match table and Good Suffix heuristic.  
+ 
+Unit-7 Backtracking  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                   5(L)hrs 
+General method, N-Queens problem, Sum of subsets problem, Graph coloring, Hamiltonian cycles. 
+ 
+Unit-8NP Completeness                                                                                                              6(L)hrs 
+Classes NP, P, NP- Hard, NP-complete and polynomial time reductions, Introduction to approximation 
+algorithms, Absolute approximations, E-approximations, Travelling salesperson problem with NP-
+complete, SAT (Boolean Satisfiability Problem) to IND-SET (Independent Set Problem) reduction. 
+IND-SET to Vertex Cover, 2-approximation algorithm for Vertex Cover. 
+ 
+ 
+                           
+Laboratory Work  
+The following is only the suggested list of Practical’s. Instructors may frame additional 
+Practical’s relevant to the course contents.  
+Experiment 
+No. 
+Experiment Title 
+1 
+A college library system stores roll numbers in both sorted and unsorted formats for 
+different departments. Analyze how the choice between Linear Search and Binary 
+Search affects search efficiency in each case. 
+
+2 
+Write a program to sort the class roll numbers of your class using a merge sort 
+algorithm and determine the time required to sort the elements. 
+3 
+Write a program to sort the university roll numbers of your class using the Quick sort 
+method and determine the time required to sort the elements. 
+4 
+Write a program to use a queue to store the node and mark it as 'visited' until all its 
+neighbours (vertices that are directly connected to it) are marked. Implement by using 
+BFS and DFS algorithms for a graph. 
+5 
+Write a program to solve fractional knapsack using the Greedy algorithm. 
+6 
+Implement Prim’s and Kruskal’s algorithms for a common network and compare their 
+effectiveness in finding the minimum spanning tree. 
+7 
+Design a program that models a road network and finds the shortest path from home to 
+college using Dijkstra’s and Bellman–Ford algorithms. 
+8 
+Write a program to find the shortest path of the multistage graph using dynamic 
+programming. 
+9 
+Implement the Floyd–Warshall algorithm to compute shortest paths among cities in a 
+state-wide network. 
+10 
+Write a program to match the pattern by using Brute Force algorithm and Rabin-Karp 
+algorithm. 
+11 
+Write a program to match the String by using KMP algorithm and Boyer-Moore 
+algorithm. 
+12 
+Write a program to find the solution to the 8-queens problem using backtracking. 
+13 
+Write a program to solve subset sum problems using backtracking. 
+ 
+ 
+Text Books 
+1. Ellis Horowitz, Sartaj Sahni and S. Rajasekharan, “Fundamentals of Computer Algorithms”, 
+Universities Press, 2nd Edition, 2007.  
+2. T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein, “Introduction to Algorithms”, PHI, 
+3rd Edition, 2009. 
+3. P. H. Dave, H. B. Dave, “Design and Analysis of Algorithms”, Pearson Education, 2nd 
+Edition, 2007. 
+ 
+ 
+ 
+
+Reference Books 
+1. M. T. Goodrich and R. Tomassia, “Algorithm Design: Foundations, Analysis and Internet 
+examples”, John Wiley and sons, 1st Edition, 2001. 
+2. S. Sridhar, “Design and Analysis of Algorithms”, Oxford Univ. Press, 2nd Edition, 2014. 
+3. Aho, Ullman and Hopcroft, “Design and Analysis of algorithms”, Pearson Education, 2nd 
+Edition, 2004. 
+4. R. Neapolitan and K. Naimipour, “Foundations of Algorithms”, Jones and Bartlett Student 
+edition, 4th edition, 2010. 
+ 
+Online Learning Materials 
+1. https://www.coursera.org/learn/cpsc-8400-design-and-analysis-of-algorithms 
+                                                                                           Accessed on Dec 27, 2025 
+2. https://www.classcentral.com/course/youtube-computer-sc-design-analysis-of-algorithms-
+47664                                                                                     Accessed on Dec 27, 2025 
+ 
+Supplementary SWAYAM Course 
+ 
+Sr. 
+No.  
+Course Name  
+Instructor  
+Host Institute  
+URL 
+1 
+Design and 
+analysis of 
+algorithms 
+ 
+Prof. Madhavan 
+Mukund   
+Chennai 
+Mathematical 
+Institute 
+https://onlinecourses.nptel.ac.in/n
+oc26_cs67/preview 
+2 
+Fundamental 
+Algorithms: 
+Design and 
+Analysis 
+Prof. 
+Sourav 
+Mukhopadhyay  
+IIT Kharagpur 
+https://onlinecourses.nptel.ac.in/n
+oc26_cs42/preview 
+3 
+Design and 
+Analysis of 
+algorithms 
+ 
+Dr. 
+Faheem 
+Syeed Masoodi  
+University 
+of 
+Kashmir 
+https://onlinecourses.swayam2.ac
+.in/cec20_cs03/preview 
+
+Course Code: ESCS102 
+Course Title: Design Thinking 
+ 
+Programme: B.Tech. 
+L: 0 T: 0 P: 2 
+Credits: 1 
+Semester: 5 
+Theory/Practical/Integ
+rated: Practical 
+Teaching Hours: 30(P)=30hrs 
+Total Max. Marks:50 
+Continuous Assessment 
+(CA) Marks: 50 
+End Semester Examination (ESE) 
+Marks: 0 
+Minimum Percentage of Numerical / Design / Programming Problems in ESE: 0 
+Duration of End Semester Examination (ESE): NIL 
+Course Type: Core Course 
+ 
+Prerequisites (if any):  NIL 
+ 
+On completion of the course, the student will have the ability to: 
+CO# 
+Course Outcomes 
+1 
+Identify user-centric problems using Design Thinking principles. 
+2 
+Apply Design Thinking tools to empathize with users and define problems. 
+3 
+Generate and evaluate innovative ideas using structured ideation techniques. 
+4 
+Develop and refine prototypes through iterative Design Thinking models. 
+5 
+Present ethical and sustainable solutions using effective storytelling and documentation. 
+ 
+Contents 
+ 
+Unit-I Overview of Design Thinking                                                                     
+4(P) hrs 
+Introduction to Design Thinking- drivers, attributes, principles of design thinking, 3Ps of design 
+thinking, features and applications of design thinking, design thinking vs traditional thinking. Case 
+Studies- General, Engineering and Service applications. 
+Activities: Identify an Opportunity and Scope of the Project Explore the possibilities and Prepare 
+design brief 
+ 
+Unit-II Design Thinking tools and techniques                                                      
+ 7(P) hrs 
+Design Thinking persona, visualisation, stakeholder mapping, journey mapping, mind mapping, 
+Methods and Tools for Empathize and Define phases, star bursting, divergent thinking, convergent 
+thinking, ethnography, brainstorming, storytelling, role playing and user interviews. Six thinking hats.  
+Activities: Apply Design Thinking Tools and Techniques to Solve a User-Centric Problem. 
+                                      
+
+Unit-III Design Thinking Models                                                                       
+ 
+12 (P) hrs 
+Double diamond design thinking model- 4D’s of double diamond (Discover, Define, Develop and 
+Deliver), feedback mechanism. Standford 5-Phase design thinking model- Empathize, Define, Ideate, 
+Prototype and Test. Feedback and iterations. 
+Activities:  
+• Apply the methods of empathize and Define Phases Finalize the problem statement 
+• Apply the methods of Ideate Phase: Generate lots of Ideas 
+• Apply the methods of Prototype Phase: Create prototypes for selected ideas 
+• Collect feedback; iterate and improve the ideas 
+• Present your solution using Storytelling method 
+ 
+Unit-IV Ethics in Design Thinking and Design Thinking for Sustainability          
+3 (P)hrs 
+Design Thinking Ethics- values and morals, five ways of ethical thinking, ethical issues, universal 
+principles of ethics. Sustainability- three pillars of sustainability, sustainable design, 2030 agenda for 
+sustainable development. 
+ 
+Project Submission: Fine tuning and submission of project report                             
+4 (P)hrs 
+ 
+Note: Students shall form into groups and identify a problem (preferably societal problem with 
+engineering orientation to solve) suitable for the design thinking and go through the process week-
+wise. At the end of each phase, brief documentation shall be submitted and a final report covering all 
+phases has to be submitted at the end of the semester. 
+Text Books:  
+1. E Balagurusamy, B. Vijaya Kumar, “Design Thinking A Beginners Perspective”, McGraw Hill 
+Education India, 1st Edition, 2025. 
+2. Michael Lewrick, Patrick Link, Larry Leifer, “The Design Thinking Playbook: Mindful Digital 
+Transformation of Teams, Products, Services, Businesses and Ecosystems”, Wiley, Edition- May 2018 
+Reference Books: 
+1. Michael Lewrick, Patrick Link, Larry Leifer, “The Design Thinking Toolbox: A Guide to Mastering 
+the Most Popular and Valuable Innovation Methods”, Wiley, Edition- March 2020 
+2. Shalini Rahul Tiwari, Rohit Rajendra Swarup, “Design Thinking: A Comprehensive Textbook”, 
+Wiley India, 2024. 
+3. Tim Brown , “Change by Design, Revised and Updated How Design Thinking Transforms 
+Organizations and Inspires Innovation”, Harper Collins, 2019 
+ 
+
+Online Learning Material 
+1. Design Thinking and Innovation — IIT Bombay (Coursera) 
+https://www.coursera.org/learn/designthinkingandinnovation   
+ 
+Accessed on 09-01-2026 
+2. Design Thinking for Innovation — University of Virginia (Coursera) 
+https://www.coursera.org/learn/uva-darden-design-thinking-innovation  
+Accessed on 09-01-2026 
+3. Design Thinking and Innovation — Harvard Business School Online 
+https://online.hbs.edu/courses/design-thinking-innovation/     
+ 
+Accessed on 09-01-2026 
+Supplementary SWAYAM Course 
+ 
+Sr. 
+No.  
+Course Name  
+Instructor  
+Host Institute  
+URL 
+1 
+Design 
+Thinking 
+and 
+Innovation 
+Prof. 
+Ravi 
+Poovaiah 
+IIT Bombay 
+https://onlinecourses.swayam2.ac
+.in/aic26_ge05/preview 
+ 
+ 
+ 
+ 
+
+Semester 6 
+ 
+

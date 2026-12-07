@@ -1,0 +1,11 @@
+/* Teacher panel shell: top bar, tabs, notification bell */
+#teacher-screen { min-height: 100vh; background: var(--bg); }
+.portal-topbar { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; background: var(--bg-card); border-bottom: 1px solid var(--border-light); }
+.portal-topbar strong { display: block; }
+.portal-main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+#teacher-screen.active { flex-direction: column; }
+#teacher-screen .portal-main { width: 100%; box-sizing: border-box; }
+.teacher-tabs { display: flex; gap: 6px; overflow-x: auto; padding: 10px 24px 0; background: var(--bg-card); border-bottom: 1px solid var(--border-light); }
+.teacher-tabs .tab-btn { white-space: nowrap; }
+.bell { position: relative; }
+.notif-count { position: absolute; top: -6px; right: -6px; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 9px; background: var(--danger); color: #fff; font-size: .7rem; align-items: center; justify-content: center; display: flex; }

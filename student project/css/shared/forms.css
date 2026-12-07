@@ -1,0 +1,39 @@
+/* Forms & Quizzes (teacher builder and lists, student answering) */
+.tf-bar { padding: 14px; } .tf-bar1 { display: flex; gap: 8px; flex-wrap: wrap; } .tf-bar1 input[type=search] { flex: 1; min-width: 220px; }
+.tf-filters { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+.tf-bar input, .tf-bar select, .tf-filters input, .tf-filters select, .tf-q select, .tf-q input, .tf-q textarea, .tf-ask input, .tf-ask select, .tf-ask textarea {
+  padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border-light); background: var(--bg-card); color: var(--text-primary); font: inherit; max-width: 100%; }
+.tf-date { display: flex; align-items: center; gap: 4px; font-size: .84rem; color: var(--text-muted); }
+.tf-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+.tf-card { padding: 14px 16px; display: grid; gap: 8px; align-content: start; } .tf-card.must { border-left: 5px solid #e53e3e; }
+.tf-ctop { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; flex-wrap: wrap; } .tf-ctitle { display: grid; gap: 2px; min-width: 0; } .tf-chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.tf-cmid { display: flex; gap: 12px; flex-wrap: wrap; font-size: .84rem; color: var(--text-muted); } .tf-prog small { color: var(--text-muted); } .tf-prog .ex-prog { background: var(--border-light); } .tf-prog .ex-prog i { background: var(--primary); }
+.tf-cact { display: flex; gap: 8px; flex-wrap: wrap; } .btn.danger, .btn-secondary.danger { color: #c53030; }
+.tf-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; } .tf-head h2 { margin: 0; }
+.tf-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; justify-content: flex-end; margin: 14px 0; } .tf-actions.top { justify-content: flex-start; margin-top: 0; } .tf-actions .muted { margin-right: auto; }
+.tf-compulsory { display: flex; gap: 10px; align-items: flex-start; padding: 12px; border: 2px dashed var(--border-light); border-radius: 12px; margin-bottom: 12px; cursor: pointer; } .tf-compulsory small { display: block; color: var(--text-muted); margin-top: 2px; } .tf-compulsory.on { border: 2px solid #e53e3e; background: rgba(229, 62, 62, .07); }
+.tf-q { margin-bottom: 12px; padding: 14px 16px; display: grid; gap: 8px; } .tf-qhead { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; } .tf-qn { width: 28px; height: 28px; border-radius: 50%; background: var(--primary); color: #fff; display: grid; place-items: center; font-size: .85rem; flex: none; }
+.tf-qtools { margin-left: auto; display: flex; gap: 12px; } .tf-qtext { font-weight: 600; width: 100%; } .tf-qhelp { width: 100%; font-size: .88rem; }
+.tf-opts { display: grid; gap: 6px; } .tf-opt { display: flex; gap: 8px; align-items: center; } .tf-opt input[type=text], .tf-opt input:not([type]) { flex: 1; } .tf-dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--border-light); flex: none; }
+.tf-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; } .tf-inl { display: grid; gap: 3px; font-size: .8rem; color: var(--text-muted); } .tf-inl textarea { min-width: 260px; }
+.tf-qfoot { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; justify-content: space-between; border-top: 1px dashed var(--border-light); padding-top: 8px; }
+.tf-req { display: flex; gap: 6px; align-items: center; font-size: .86rem; cursor: pointer; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border-light); } .tf-req small { color: var(--text-muted); } .tf-req.on { border-color: #e53e3e; color: #c53030; background: rgba(229, 62, 62, .07); }
+.tf-add { display: grid; gap: 8px; } .tf-addrow { display: flex; gap: 8px; flex-wrap: wrap; }
+.tf-table td { vertical-align: middle; } .tf-view { max-height: 60vh; overflow: auto; } .tf-vq { padding: 10px 0; border-bottom: 1px solid var(--border-light); } .tf-vans { margin-top: 4px; white-space: pre-wrap; } .tf-vmarks { margin-top: 6px; }
+.tf-must a { font-weight: 600; }
+.tf-timer { position: sticky; top: 8px; z-index: 5; margin: 0 0 12px auto; width: fit-content; padding: 8px 16px; border-radius: 999px; background: var(--primary); color: #fff; font-weight: 700; font-variant-numeric: tabular-nums; box-shadow: 0 4px 14px rgba(0, 0, 0, .15); } .tf-timer.hot { background: #e53e3e; animation: tfpulse 1s infinite; }
+@keyframes tfpulse { 50% { opacity: .65; } }
+.tf-ask { margin-bottom: 12px; padding: 14px 16px; display: grid; gap: 8px; } .tf-star { color: #e53e3e; font-weight: 700; } .tf-answer input[type=text], .tf-answer input:not([type]), .tf-answer textarea { width: 100%; } .tf-qerr { color: #c53030; font-size: .85rem; min-height: 0; }
+.tf-choices { display: grid; gap: 6px; } .tf-choice { display: flex; gap: 8px; align-items: center; padding: 8px 12px; border: 1px solid var(--border-light); border-radius: 10px; cursor: pointer; } .tf-choice:hover { background: var(--bg-card2); }
+.tf-scale { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; } .tf-sc { display: grid; justify-items: center; gap: 2px; cursor: pointer; font-size: .9rem; }
+.tf-upl { display: grid; gap: 6px; } .tf-file { display: flex; gap: 10px; align-items: center; padding: 6px 10px; border: 1px solid var(--border-light); border-radius: 8px; } .tf-pick { cursor: pointer; width: fit-content; }
+.tf-filters > select, .tf-filters > input, .tf-bar select, .tf-bar .tf-filters input { width: auto !important; flex: 0 1 auto; } .tf-filters > input[type=search] { min-width: 240px; flex: 1 1 240px; }
+
+/* each form type has its own colour: a stripe on its card, its title, its "New" button */
+.tf-card.k-form, .tf-head.k-form { --k: #64748B; } .tf-card.k-quiz, .tf-head.k-quiz { --k: #F59E0B; } .tf-card.k-feedback, .tf-head.k-feedback { --k: #10B981; }
+.tf-card.k-submission, .tf-head.k-submission { --k: #3D5EE1; } .tf-card.k-survey, .tf-head.k-survey { --k: #A855F7; }
+.tf-card[class*="k-"] { border-left: 4px solid var(--k); }
+.tf-head[class*="k-"] h2 { color: var(--k); }
+.tf-new { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+.tf-newk.k-form { border-color: #64748B; } .tf-newk.k-quiz { border-color: #F59E0B; } .tf-newk.k-feedback { border-color: #10B981; } .tf-newk.k-submission { border-color: #3D5EE1; } .tf-newk.k-survey { border-color: #A855F7; }
+.kind-chip.k-survey { background: color-mix(in srgb, #A855F7 15%, transparent); color: #A855F7; }

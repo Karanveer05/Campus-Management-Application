@@ -1,0 +1,58 @@
+  <!-- ===== PORTAL LOGIN (server-backed, role based) ===== -->
+  <div id="portal-auth-screen" class="screen hidden">
+    <button class="theme-toggle theme-toggle-float" onclick="toggleTheme()" aria-label="Toggle theme"></button>
+    <section class="auth-hero" aria-hidden="true">
+      <div class="auth-brand"><span class="brand-mark">C</span><span>Campus</span></div>
+      <h2>Your whole college life, in one place.</h2>
+      <p>Timetables, assignments, attendance and messages for students and teachers.</p>
+      <ul>
+        <li><span>📅</span> Live timetable with current and next class</li>
+        <li><span>📝</span> Assignments sent to the right students only</li>
+        <li><span>📊</span> Attendance with a skip / recover calculator</li>
+      </ul>
+    </section>
+    <div class="portal-box">
+      <h1>Campus</h1>
+      <p class="portal-sub" id="portal-sub">Sign in to your student account</p>
+      <div class="tabs" id="portal-role-tabs">
+        <button class="tab-btn active" data-role="student" onclick="portalSetRole('student')">Student</button>
+        <button class="tab-btn" data-role="teacher" onclick="portalSetRole('teacher')">Teacher</button>
+        <button class="tab-btn" data-role="owner" onclick="portalSetRole('owner')">Owner</button>
+      </div>
+      <div class="portal-field hidden" id="portal-name-row"><label for="pl-name">Full name</label><input id="pl-name" autocomplete="name" /></div>
+      <div class="portal-field hidden" id="portal-phone-row"><label for="pl-phone">Mobile number *</label><input id="pl-phone" type="tel" autocomplete="tel" placeholder="e.g. 98765 43210" /><span class="portal-hint">Passcode reset codes are texted here</span></div>
+      <div class="portal-field"><label for="pl-email" id="pl-email-label">Email</label><input id="pl-email" type="text" autocomplete="username" /></div>
+      <div class="portal-field"><label for="pl-password">Password</label><input id="pl-password" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')portalSubmit()" /></div>
+      <label class="check-row" id="portal-remember-row"><input type="checkbox" id="pl-remember" /> <span>Keep me signed in on this device</span></label>
+
+      <div id="portal-student-fields" class="portal-section hidden">
+        <h3>Student details</h3>
+        <div class="portal-grid">
+                    <div class="portal-field"><label for="ps-year">Year *</label><select id="ps-year"><option value="1">1st</option><option value="2">2nd</option><option value="3">3rd</option><option value="4">4th</option></select></div>
+          <div class="portal-field"><label for="ps-semester">Semester *</label><select id="ps-semester"></select></div>
+          <div class="portal-field"><label for="ps-crn">CRN *</label><input id="ps-crn" /></div>
+          <div class="portal-field"><label for="ps-urn">URN *</label><input id="ps-urn" /></div>
+          <div class="portal-field"><label for="ps-branch">Branch *</label><input id="ps-branch" placeholder="e.g. CSE" /></div>
+          <div class="portal-field"><label for="ps-section">Section *</label><input id="ps-section" placeholder="e.g. A" /></div>
+          <div class="portal-field"><label for="ps-subsection">Subsection</label><input id="ps-subsection" placeholder="e.g. A1" /></div>
+        </div>
+      </div>
+      <div id="portal-teacher-fields" class="portal-section hidden">
+        <h3>Teacher details</h3>
+        <div class="portal-grid">
+          <div class="portal-field"><label for="pt-id">Teacher ID *</label><input id="pt-id" /></div>
+          <div class="portal-field"><label for="pt-dept">Department *</label><input id="pt-dept" /></div>
+        </div>
+        <div class="portal-field"><label for="pt-subjects">Subjects (comma separated)</label><input id="pt-subjects" /></div>
+        <div class="portal-field"><label for="pt-contact">Public contact (shown to students)</label><input id="pt-contact" placeholder="Optional, e.g. office email" /></div>
+        <div class="portal-field"><label for="pt-invite">Invite code *</label><input id="pt-invite" type="password" autocomplete="off" /></div>
+      </div>
+
+      <div class="portal-error" id="portal-error" role="alert"></div>
+      <button class="btn btn-primary full-width" id="portal-submit" onclick="portalSubmit()">Sign in</button>
+      <div class="portal-links">
+        <button class="btn-link hidden" id="portal-toggle" hidden aria-hidden="true" tabindex="-1"></button>
+        <button class="btn-link" id="portal-forgot" onclick="forgotModal()">Forgot passcode?</button>
+      </div>
+    </div>
+  </div>

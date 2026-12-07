@@ -1,0 +1,13 @@
+# Campus 365 meeting server. The keys below are private (made by secure_meetings.bat); the app reads the same pair from server/.livekit_keys.
+port: 7880
+bind_addresses:
+  - ""
+rtc:
+  tcp_port: 7881
+  port_range_start: 50000
+  port_range_end: 50400
+  use_external_ip: false
+keys:
+  c365fc67086c6726: "vLPfY1ob5GMHRZoRAXV73fiE0JFfpTLHf1dIZzXnAOfR4BXuj3CDQnsJxes0dzYT"
+logging:
+  level: warn
