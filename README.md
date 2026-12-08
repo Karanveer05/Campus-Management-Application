@@ -226,6 +226,9 @@ The project aims to reduce repetitive manual work, make academic information eas
       <br><b>Workout Progress Tracker</b>
     </td>
   </tr>
+  <p align="center">
+ <b>📸 There are also many feature fon the student pannel AI build the plan for the mst and final exam also make a customize time table which includes all the activity like classes ,meals,gym,self study also have feature to build the mock test and daily quizes  acc the the plan  also contain the expense tracker and many more features→</b>
+</p>
 </table>
 
 ---
